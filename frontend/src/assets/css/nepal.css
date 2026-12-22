@@ -10,3 +10,68 @@
   height: 34px;
   margin-right: 8px;
 }
+
+/* Header: keep the brand, button and nav toggle from colliding on small screens */
+@media (max-width: 575.98px) {
+  .header .logo h1 {
+    font-size: 16px;
+  }
+
+  .header .btn-getstarted {
+    display: none;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 1199.98px) {
+  .header .logo h1 {
+    font-size: 19px;
+  }
+
+  .header .btn-getstarted {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+}
+
+/* Between 1200 and 1400px the full desktop nav plus the long brand do not fit */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .header .logo h1 {
+    font-size: 18px;
+  }
+
+  .header .btn-getstarted {
+    margin-left: 12px;
+    padding: 7px 14px;
+    font-size: 13px;
+  }
+
+  .navmenu a,
+  .navmenu a:focus {
+    padding: 18px 8px;
+    font-size: 14px;
+  }
+}
+
+/* Light theme for the hero booking form (it inherits the hero's dark-section colors by default) */
+.travel-hero .booking-form-wrapper .booking-form {
+  background-color: #ffffff;
+  color-scheme: light;
+  box-shadow: 0 10px 40px rgba(3, 16, 19, 0.35);
+}
+
+.travel-hero .booking-form-wrapper .booking-form .form-title,
+.travel-hero .booking-form-wrapper .booking-form label {
+  color: #1c4b56;
+}
+
+.travel-hero .booking-form-wrapper .booking-form .form-control,
+.travel-hero .booking-form-wrapper .booking-form .form-select {
+  background-color: #ffffff;
+  color: #051e23;
+  border-color: #cfdde0;
+}
+
+.travel-hero .booking-form-wrapper .booking-form .form-control::placeholder,
+.travel-hero .booking-form-wrapper .booking-form .form-select::placeholder {
+  color: #7a8a8e;
+}
