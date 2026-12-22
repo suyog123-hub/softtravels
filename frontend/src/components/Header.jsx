@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 
+import { BRAND } from '../config'
+
 const NAV = [
   { to: '/', label: 'Home' },
   { to: '/about', label: 'About' },
@@ -109,7 +111,7 @@ export default function Header() {
     <header id="header" className="header d-flex align-items-center fixed-top">
       <div className="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
         <Link to="/" className="logo d-flex align-items-center me-auto me-xl-0" onClick={closeMobile}>
-          <h1 className="sitename">Tour</h1>
+          <h1 className="sitename">{BRAND}</h1>
         </Link>
 
         <nav id="navmenu" className="navmenu">

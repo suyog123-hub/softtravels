@@ -47,7 +47,7 @@ export default function Contact() {
                 </div>
                 <div className="info-content">
                   <h4>Our Address</h4>
-                  <p>1842 Maple Avenue, Portland, Oregon 97204</p>
+                  <p>Thamel Marg, Thamel, Kathmandu 44600, Nepal</p>
                 </div>
               </div>
             </div>
@@ -59,8 +59,8 @@ export default function Contact() {
                 </div>
                 <div className="info-content">
                   <h4>Email Address</h4>
-                  <p><a href="mailto:info@example.com">info@example.com</a></p>
-                  <p><a href="mailto:bookings@example.com">bookings@example.com</a></p>
+                  <p><a href="mailto:info@nepalyatra.com.np">info@nepalyatra.com.np</a></p>
+                  <p><a href="mailto:bookings@nepalyatra.com.np">bookings@nepalyatra.com.np</a></p>
                 </div>
               </div>
             </div>
@@ -72,8 +72,8 @@ export default function Contact() {
                 </div>
                 <div className="info-content">
                   <h4>Hours of Operation</h4>
-                  <p>Sunday-Fri: 9 AM - 6 PM</p>
-                  <p>Saturday: 9 AM - 4 PM</p>
+                  <p>Sunday-Friday: 9 AM - 6 PM</p>
+                  <p>Saturday: 10 AM - 4 PM</p>
                 </div>
               </div>
             </div>
@@ -83,7 +83,7 @@ export default function Contact() {
         {/* Google Maps (Full Width) */}
         <div className="map-section" data-aos="fade-up" data-aos-delay="200">
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d48389.78314118045!2d-74.006138!3d40.710059!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a22a3bda30d%3A0xb89d1fe6bc499443!2sDowntown%20Conference%20Center!5e0!3m2!1sen!2sus!4v1676961268712!5m2!1sen!2sus"
+            src="https://www.google.com/maps?q=Thamel,+Kathmandu,+Nepal&output=embed"
             width="100%"
             height="500"
             style={{ border: 0 }}

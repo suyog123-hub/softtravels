@@ -17,7 +17,7 @@ export function Stars({ rating = 0 }) {
 }
 
 export const money = (value) =>
-  `$${Number(value || 0).toLocaleString('en-US', { maximumFractionDigits: 0 })}`
+  `Rs ${Number(value || 0).toLocaleString('en-IN', { maximumFractionDigits: 0 })}`
 
 export default function TourCard({ tour, variant = 'featured' }) {
   const badgeClass = tour.badge_type && tour.badge_type !== 'accent' ? ` ${tour.badge_type}` : ''

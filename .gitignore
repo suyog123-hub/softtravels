@@ -18,6 +18,9 @@ db.sqlite3
 mirror/
 .mirror_site.py
 .extract_seed.py
+.build_nepal_seed.py
+.fetch_nepal_images.py
+.fetch_wiki_images.py
 /seed_data.json
 
 # python

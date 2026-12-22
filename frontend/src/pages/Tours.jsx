@@ -22,7 +22,7 @@ const OFFERS = [
     title: 'Mediterranean Cruise',
     text: 'Explore Italy, Greece, and Spain with luxury accommodations and gourmet dining.',
     urgency: 'Only 3 seats left!',
-    image: '/assets/img/travel/misc-12.webp',
+    image: '/assets/nepal/pokhara.jpg',
     alt: 'Cruise',
   },
   {
@@ -30,7 +30,7 @@ const OFFERS = [
     title: 'African Safari',
     text: 'Witness the great migration and encounter magnificent wildlife in their natural habitat.',
     urgency: 'Limited time offer!',
-    image: '/assets/img/travel/misc-8.webp',
+    image: '/assets/nepal/rhino.jpg',
     alt: 'Safari',
   },
 ]
@@ -87,14 +87,19 @@ export default function Tours() {
 
   const onChange = (e) => setFilters({ ...filters, [e.target.name]: e.target.value })
 
+  const parseRange = (value) => {
+    if (value.endsWith('+')) return [Number(value.slice(0, -1)), Infinity]
+    const [min, max] = value.split('-').map(Number)
+    return [min, max]
+  }
+
   const visibleTours = tours.filter((tour) => {
     if (filters.duration) {
-      const days = tour.duration_days
-      const [min, max] = filters.duration.replace('+', '-999').split('-').map(Number)
-      if (days < min || days > max) return false
+      const [min, max] = parseRange(filters.duration)
+      if (tour.duration_days < min || tour.duration_days > max) return false
     }
     if (filters.price) {
-      const [min, max] = filters.price.replace('+', '-999999').split('-').map(Number)
+      const [min, max] = parseRange(filters.price)
       if (Number(tour.price) < min || Number(tour.price) > max) return false
     }
     if (filters.type) {
@@ -158,10 +163,10 @@ export default function Tours() {
                   <div className="col-lg-3 col-md-6 mb-3">
                     <select className="form-select" name="price" value={filters.price} onChange={onChange}>
                       <option value="">Price Range</option>
-                      <option value="0-500">$0 - $500</option>
-                      <option value="500-1000">$500 - $1,000</option>
-                      <option value="1000-2000">$1,000 - $2,000</option>
-                      <option value="2000+">$2,000+</option>
+                      <option value="0-25000">Rs 0 - Rs 25,000</option>
+                      <option value="25000-75000">Rs 25,000 - Rs 75,000</option>
+                      <option value="75000-150000">Rs 75,000 - Rs 1,50,000</option>
+                      <option value="150000+">Rs 1,50,000+</option>
                     </select>
                   </div>
                 </div>

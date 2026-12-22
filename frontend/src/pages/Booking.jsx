@@ -256,6 +256,7 @@ export default function Booking() {
                             <label htmlFor="nationality">Nationality</label>
                             <select name="nationality" id="nationality" className="form-select" required value={form.nationality} onChange={onChange}>
                               <option value="">Select nationality...</option>
+                              <option value="NP">Nepal</option>
                               <option value="US">United States</option>
                               <option value="CA">Canada</option>
                               <option value="UK">United Kingdom</option>
@@ -295,7 +296,7 @@ export default function Booking() {
                               </label>
                             </div>
                             <div className="addon-price">
-                              <span className="price">$89</span>
+                              <span className="price">Rs 89</span>
                               <span className="period">per person</span>
                             </div>
                           </div>
@@ -311,7 +312,7 @@ export default function Booking() {
                               </label>
                             </div>
                             <div className="addon-price">
-                              <span className="price">$45</span>
+                              <span className="price">Rs 45</span>
                               <span className="period">per trip</span>
                             </div>
                           </div>
@@ -327,7 +328,7 @@ export default function Booking() {
                               </label>
                             </div>
                             <div className="addon-price">
-                              <span className="price">$120</span>
+                              <span className="price">Rs 120</span>
                               <span className="period">per night</span>
                             </div>
                           </div>
@@ -343,7 +344,7 @@ export default function Booking() {
                               </label>
                             </div>
                             <div className="addon-price">
-                              <span className="price">$199</span>
+                              <span className="price">Rs 199</span>
                               <span className="period">per day</span>
                             </div>
                           </div>
@@ -460,7 +461,7 @@ export default function Booking() {
                 </div>
 
                 <div className="selected-tour">
-                  <img src="/assets/img/travel/tour-15.webp" alt="Selected Tour" className="img-fluid" />
+                  <img src="/assets/nepal/langtang.jpg" alt="Selected Tour" className="img-fluid" />
                   <div className="tour-info">
                     <h5>Amazing Bali Adventure</h5>
                     <p><i className="bi bi-calendar"></i> 7 Days / 6 Nights</p>
@@ -486,23 +487,23 @@ export default function Booking() {
                 <div className="price-breakdown">
                   <div className="price-item">
                     <span className="description">Base Price (2 Adults)</span>
-                    <span className="amount">$1,899</span>
+                    <span className="amount">Rs 1,899</span>
                   </div>
                   <div className="price-item">
                     <span className="description">Travel Insurance</span>
-                    <span className="amount">$178</span>
+                    <span className="amount">Rs 178</span>
                   </div>
                   <div className="price-item">
                     <span className="description">Airport Transfer</span>
-                    <span className="amount">$90</span>
+                    <span className="amount">Rs 90</span>
                   </div>
                   <div className="price-item tax-item">
                     <span className="description">Taxes & Fees</span>
-                    <span className="amount">$156</span>
+                    <span className="amount">Rs 156</span>
                   </div>
                   <div className="price-total">
                     <span className="description">Total Amount</span>
-                    <span className="amount">$2,323</span>
+                    <span className="amount">Rs 2,323</span>
                   </div>
                 </div>
 
@@ -510,7 +511,7 @@ export default function Booking() {
                   <h5>Need Help?</h5>
                   <p>Our travel experts are here to assist you</p>
                   <div className="contact-info">
-                    <p><i className="bi bi-telephone"></i> +1 (555) 123-4567</p>
+                    <p><i className="bi bi-telephone"></i> +977 1 441 2345</p>
                     <p><i className="bi bi-envelope"></i> <a href="mailto:bookings@example.com">bookings@example.com</a></p>
                   </div>
                   <div className="support-hours">

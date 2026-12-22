@@ -1,0 +1,7 @@
+/* Nepal-specific overrides on top of the original template styles */
+
+.travel-hero .hero-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

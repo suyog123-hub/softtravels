@@ -24,14 +24,14 @@ export default function About() {
           <div className="row align-items-center mb-5">
             <div className="col-lg-5" data-aos="zoom-in" data-aos-delay="300">
               <div className="hero-image">
-                <img src="/assets/img/travel/showcase-7.webp" className="img-fluid" alt="Travel Adventure" />
+                <img src="/assets/nepal/annapurna.jpg" className="img-fluid" alt="Travel Adventure" />
                 <div className="floating-stats">
                   <div className="stat-item">
-                    <span className="number">50+</span>
-                    <span className="label">Countries</span>
+                    <span className="number">45+</span>
+                    <span className="label">Trekking Routes</span>
                   </div>
                   <div className="stat-item">
-                    <span className="number">15K</span>
+                    <span className="number">3.5K</span>
                     <span className="label">Happy Travelers</span>
                   </div>
                 </div>

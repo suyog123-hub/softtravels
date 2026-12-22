@@ -7,6 +7,7 @@ import NewsletterForm from '../components/NewsletterForm'
 import SectionTitle from '../components/SectionTitle'
 import TestimonialsSlider from '../components/TestimonialsSlider'
 import TourCard, { money } from '../components/TourCard'
+import { PHONE, PHONE_TEL } from '../config'
 
 function FeaturedDestinationMain({ destination }) {
   if (!destination) return null
@@ -84,9 +85,7 @@ export default function Home() {
       {/* Travel Hero Section */}
       <section id="travel-hero" className="travel-hero section dark-background">
         <div className="hero-background">
-          <video autoPlay muted loop playsInline>
-            <source src="/assets/img/travel/video-2.mp4" type="video/mp4" />
-          </video>
+          <img src="/assets/nepal/everest-base-camp.jpg" alt="Himalayan trail in Nepal" />
           <div className="hero-overlay"></div>
         </div>
 
@@ -96,9 +95,8 @@ export default function Home() {
               <div className="hero-text" data-aos="fade-up" data-aos-delay="100">
                 <h1 className="hero-title">Discover Your Perfect Journey</h1>
                 <p className="hero-subtitle">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
-                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                  exercitation.
+                  From the snow-capped Himalayas to the jungles of Chitwan, explore Nepal with
+                  local experts who plan every trail, teahouse and transfer for you.
                 </p>
                 <div className="hero-buttons">
                   <Link to="/tours" className="btn btn-primary me-3">Start Exploring</Link>
@@ -120,16 +118,16 @@ export default function Home() {
           <div className="row align-items-center mb-5">
             <div className="col-lg-6" data-aos="fade-right" data-aos-delay="200">
               <div className="content">
-                <h3>Explore the World with Confidence</h3>
+                <h3>Explore Nepal with Confidence</h3>
                 <p>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                  exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                  NepalYatra is a Kathmandu-based travel company guiding visitors through Nepal's
+                  mountains, valleys and Terai since 2014. Our guides are licensed, local and proud
+                  of every trail they share.
                 </p>
                 <p>
-                  Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-                  fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa
-                  qui officia deserunt mollit anim id est laborum.
+                  Whether you want a gentle heritage walk through Patan and Boudhanath, a family
+                  safari in Chitwan or a full Everest Base Camp expedition, we handle permits,
+                  teahouses, transport and safety so you can simply enjoy the journey.
                 </p>
                 <div className="stats-row">
                   {stats.map((stat) => (
@@ -143,7 +141,7 @@ export default function Home() {
             </div>
             <div className="col-lg-6" data-aos="fade-left" data-aos-delay="300">
               <div className="about-image">
-                <img src="/assets/img/travel/showcase-8.webp" alt="Travel Experience" className="img-fluid rounded-4" />
+                <img src="/assets/nepal/annapurna.jpg" alt="Annapurna range in Nepal" className="img-fluid rounded-4" />
                 <div className="experience-badge">
                   <div className="experience-number">15+</div>
                   <div className="experience-text">Years of Excellence</div>
@@ -258,16 +256,16 @@ export default function Home() {
 
                 <div className="quick-contact">
                   <span className="contact-label">Need help choosing?</span>
-                  <a href="tel:+1555123456" className="contact-link">
+                  <a href={`tel:${PHONE_TEL}`} className="contact-link">
                     <i className="bi bi-telephone"></i>
-                    Call +1 (555) 123-456
+                    Call {PHONE}
                   </a>
                 </div>
               </div>
             </div>
 
             <div className="visual-element">
-              <img src="/assets/img/travel/showcase-3.webp" alt="Travel Adventure" className="hero-image" loading="lazy" />
+              <img src="/assets/nepal/pokhara.jpg" alt="Phewa Lake, Pokhara" className="hero-image" loading="lazy" />
               <div className="image-overlay">
                 <div className="stat-item">
                   <span className="stat-number">500+</span>

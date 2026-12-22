@@ -64,7 +64,7 @@ export default function BlogDetails() {
             </div>
 
             <div className="article-featured-image" data-aos="zoom-in">
-              <img src="/assets/img/blog/blog-hero-1.webp" alt="UI Design Evolution" className="img-fluid" />
+              <img src="/assets/nepal/everest.jpg" alt="UI Design Evolution" className="img-fluid" />
             </div>
 
             <div className="article-wrapper">
@@ -109,7 +109,7 @@ export default function BlogDetails() {
                   <h2>The Skeuomorphic Era</h2>
                   <div className="image-with-caption right">
                     <img
-                      src="/assets/img/blog/blog-hero-2.webp"
+                      src="/assets/nepal/boudhanath.jpg"
                       alt="Skeuomorphic Design Example"
                       className="img-fluid"
                       loading="lazy"

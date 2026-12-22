@@ -80,9 +80,20 @@ class Command(BaseCommand):
 
         Destination.objects.all().delete()
         order = 0
+        used_slugs = set()
+
+        def unique_slug(base):
+            slug = base
+            suffix = 2
+            while slug in used_slugs:
+                slug = f"{base}-{suffix}"
+                suffix += 1
+            used_slugs.add(slug)
+            return slug
+
         for item in data["home_destinations"]:
             Destination.objects.create(
-                slug=slugify(item["name"]),
+                slug=unique_slug(slugify(item["name"])),
                 name=item["name"],
                 country=item["country"],
                 tagline=item.get("tagline", ""),
@@ -101,7 +112,7 @@ class Command(BaseCommand):
             order += 1
         for item in data["destinations"]:
             Destination.objects.create(
-                slug=item["slug"],
+                slug=unique_slug(item["slug"]),
                 name=item["name"],
                 country=item["country"],
                 tagline=item["description"],

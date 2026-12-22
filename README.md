@@ -1,8 +1,9 @@
-# Tour & Travel
+# NepalYatra - Tour & Travel
 
-A full travel website clone built with a **React (Vite) frontend** and a **Django REST Framework backend**.
-The visual design, color theme, typography and layout replicate the BootstrapMade "Tour" travel template
-(Bootstrap 5.3) exactly, with the original template stylesheet reused as-is.
+A full travel website for a Nepal-based travel company, built with a **React (Vite) frontend** and a **Django REST Framework backend**.
+The visual design, color theme, typography and layout follow the BootstrapMade "Tour" travel template
+(Bootstrap 5.3) exactly, with the original template stylesheet reused as-is. All content, imagery and
+pricing have been localized for Nepal.
 
 ## Project structure
 
@@ -140,5 +141,7 @@ Or with the GitHub CLI: `gh repo create <repo-name> --public --source=. --push`.
 
 ## Credits
 
-Design based on the free **Tour** travel template by [BootstrapMade](https://bootstrapmade.com/)
-(licensed for reuse with attribution, which is kept in the footer).
+- Design based on the free **Tour** travel template by [BootstrapMade](https://bootstrapmade.com/)
+  (licensed for reuse with attribution, which is kept in the footer).
+- Nepal photography from Wikimedia Commons, stored locally in
+  `frontend/public/assets/nepal/` with per-file credits in `frontend/public/assets/nepal/credits.json`.

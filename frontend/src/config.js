@@ -1,0 +1,8 @@
+export const BRAND = 'NepalYatra'
+export const TAGLINE = 'Tours & Travels'
+export const PHONE = '+977 1 441 2345'
+export const PHONE_TEL = '+97714412345'
+export const EMAIL = 'info@nepalyatra.com.np'
+export const ADDRESS_LINE1 = 'Thamel Marg, Thamel'
+export const ADDRESS_LINE2 = 'Kathmandu 44600, Nepal'
+export const CURRENCY = 'Rs'

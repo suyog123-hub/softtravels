@@ -4,7 +4,7 @@ export default function PageTitle({ title, crumbs = [] }) {
   return (
     <div
       className="page-title dark-background"
-      style={{ backgroundImage: 'url(/assets/img/travel/showcase-8.webp)' }}
+      style={{ backgroundImage: 'url(/assets/nepal/everest.jpg)' }}
     >
       <div className="container position-relative">
         <h1>{title}</h1>

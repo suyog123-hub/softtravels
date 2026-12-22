@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 
 import NewsletterForm from './NewsletterForm'
+import { ADDRESS_LINE1, ADDRESS_LINE2, BRAND, EMAIL, PHONE } from '../config'
 
 export default function Footer() {
   return (
@@ -21,13 +22,13 @@ export default function Footer() {
         <div className="row gy-4">
           <div className="col-lg-4 col-md-6 footer-about">
             <Link to="/" className="d-flex align-items-center">
-              <span className="sitename">Tour</span>
+              <span className="sitename">{BRAND}</span>
             </Link>
             <div className="footer-contact pt-3">
-              <p>A108 Adam Street</p>
-              <p>New York, NY 535022</p>
-              <p className="mt-3"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
-              <p><strong>Email:</strong> <span>info@example.com</span></p>
+              <p>{ADDRESS_LINE1}</p>
+              <p>{ADDRESS_LINE2}</p>
+              <p className="mt-3"><strong>Phone:</strong> <span>{PHONE}</span></p>
+              <p><strong>Email:</strong> <span><a href={`mailto:${EMAIL}`}>{EMAIL}</a></span></p>
             </div>
           </div>
 
@@ -65,7 +66,7 @@ export default function Footer() {
       </div>
 
       <div className="container copyright text-center mt-4">
-        <p>© <span>Copyright</span> <strong className="px-1 sitename">MyWebsite</strong> <span>All Rights Reserved</span></p>
+        <p>© <span>Copyright</span> <strong className="px-1 sitename">{BRAND}</strong> <span>All Rights Reserved</span></p>
         <div className="credits">
           Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
         </div>

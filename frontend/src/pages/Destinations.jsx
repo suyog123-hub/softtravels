@@ -9,11 +9,11 @@ import { money } from '../components/TourCard'
 
 const FILTERS = [
   { label: 'All Locales', filter: '*' },
-  { label: 'Tropical', filter: '.filter-tropical' },
-  { label: 'Alpine', filter: '.filter-mountain' },
-  { label: 'Cityscapes', filter: '.filter-urban' },
-  { label: 'Heritage', filter: '.filter-historical' },
-  { label: 'Seaside', filter: '.filter-coastal' },
+  { label: 'Himalayan', filter: '.filter-mountain' },
+  { label: 'Heritage', filter: '.filter-heritage' },
+  { label: 'Lakes', filter: '.filter-lakes' },
+  { label: 'Wildlife', filter: '.filter-wildlife' },
+  { label: 'Hills', filter: '.filter-hill' },
 ]
 
 export default function Destinations() {

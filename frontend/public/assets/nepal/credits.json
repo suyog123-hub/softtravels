@@ -1,0 +1,86 @@
+{
+  "kathmandu.jpg": {
+    "title": "File:Shiva Parvati Temple, Kathmandu Durbar Square-070A1279.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shiva_Parvati_Temple,_Kathmandu_Durbar_Square-070A1279.jpg",
+    "artist": "Bijay Chaurasia",
+    "license": "CC BY-SA 4.0"
+  },
+  "pashupatinath.jpg": {
+    "title": "File:Sadhu during Maha Shivaratri Celebrations at Pashupatinath Temple, Kathmandu, Nepal-070A6901.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sadhu_during_Maha_Shivaratri_Celebrations_at_Pashupatinath_Temple,_Kathmandu,_Nepal-070A6901.jpg",
+    "artist": "Bijay Chaurasia",
+    "license": "CC BY-SA 4.0"
+  },
+  "patan.jpg": {
+    "title": "Patan Durbar Square",
+    "source": "https://en.wikipedia.org/wiki/Patan_Durbar_Square",
+    "artist": "Wikipedia contributors",
+    "license": "CC"
+  },
+  "bhaktapur.jpg": {
+    "title": "Bhaktapur Durbar Square",
+    "source": "https://en.wikipedia.org/wiki/Bhaktapur_Durbar_Square",
+    "artist": "Wikipedia contributors",
+    "license": "CC"
+  },
+  "boudhanath.jpg": {
+    "title": "Boudha Stupa",
+    "source": "https://en.wikipedia.org/wiki/Boudhanath",
+    "artist": "Wikipedia contributors",
+    "license": "CC"
+  },
+  "swayambhunath.jpg": {
+    "title": "Swayambhunath",
+    "source": "https://en.wikipedia.org/wiki/Swayambhunath",
+    "artist": "Wikipedia contributors",
+    "license": "CC"
+  },
+  "lumbini.jpg": {
+    "title": "Lumbini",
+    "source": "https://en.wikipedia.org/wiki/Lumbini",
+    "artist": "Wikipedia contributors",
+    "license": "CC"
+  },
+  "rara.jpg": {
+    "title": "Rara Lake",
+    "source": "https://en.wikipedia.org/wiki/Rara_Lake",
+    "artist": "Wikipedia contributors",
+    "license": "CC"
+  },
+  "nagarkot.jpg": {
+    "title": "Nagarkot",
+    "source": "https://en.wikipedia.org/wiki/Nagarkot",
+    "artist": "Wikipedia contributors",
+    "license": "CC"
+  },
+  "langtang.jpg": {
+    "title": "Langtang National Park",
+    "source": "https://en.wikipedia.org/wiki/Langtang_National_Park",
+    "artist": "Wikipedia contributors",
+    "license": "CC"
+  },
+  "manaslu.jpg": {
+    "title": "Manaslu",
+    "source": "https://en.wikipedia.org/wiki/Manaslu",
+    "artist": "Wikipedia contributors",
+    "license": "CC"
+  },
+  "momo.jpg": {
+    "title": "Momo (food)",
+    "source": "https://en.wikipedia.org/wiki/Momo_%28food%29",
+    "artist": "Wikipedia contributors",
+    "license": "CC"
+  },
+  "river.jpg": {
+    "title": "Trishuli River",
+    "source": "https://en.wikipedia.org/wiki/Trishuli_River",
+    "artist": "Wikipedia contributors",
+    "license": "CC"
+  },
+  "rhino.jpg": {
+    "title": "Indian rhinoceros",
+    "source": "https://en.wikipedia.org/wiki/Greater_one-horned_rhinoceros",
+    "artist": "Wikipedia contributors",
+    "license": "CC"
+  }
+}

@@ -34,10 +34,10 @@ export default function DestinationDetails() {
           {/* Hero Section */}
           <div className="destination-hero" data-aos="fade-up" data-aos-delay="100">
             <div className="hero-image">
-              <img src="/assets/img/travel/destination-3.webp" alt="Santorini" className="img-fluid" />
+              <img src="/assets/nepal/kathmandu.jpg" alt="Pokhara" className="img-fluid" />
               <div className="hero-overlay">
                 <div className="hero-content">
-                  <h1>Santorini, Greece</h1>
+                  <h1>Pokhara, Nepal</h1>
                   <p className="hero-tagline">The Crown Jewel of the Aegean Sea</p>
                 </div>
               </div>
@@ -50,7 +50,7 @@ export default function DestinationDetails() {
               <div className="col-lg-8 mx-auto">
                 <h2>Discover the Magic</h2>
                 <p>
-                  Perched on volcanic cliffs overlooking the deep blue Aegean Sea, Santorini
+                  Nestled between the Annapurna foothills and the calm waters of Phewa Lake, Pokhara
                   captivates visitors with its iconic white-washed buildings, stunning sunsets, and
                   rich ancient history. This enchanting Greek island offers a perfect blend of
                   relaxation and adventure, from exploring archaeological sites to savoring
@@ -64,13 +64,13 @@ export default function DestinationDetails() {
           <div className="attractions-section" data-aos="fade-up" data-aos-delay="300">
             <div className="section-header">
               <h2>Must-Visit Attractions</h2>
-              <p>Experience the best of what Santorini has to offer</p>
+              <p>Experience the best of what Pokhara has to offer</p>
             </div>
             <div className="row gy-4">
               <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
                 <div className="attraction-item">
                   <div className="attraction-image">
-                    <img src="/assets/img/travel/destination-3.webp" alt="Oia Village" className="img-fluid" />
+                    <img src="/assets/nepal/kathmandu.jpg" alt="Oia Village" className="img-fluid" />
                   </div>
                   <div className="attraction-content">
                     <h4>Oia Village</h4>
@@ -81,7 +81,7 @@ export default function DestinationDetails() {
               <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
                 <div className="attraction-item">
                   <div className="attraction-image">
-                    <img src="/assets/img/travel/destination-7.webp" alt="Red Beach" className="img-fluid" />
+                    <img src="/assets/nepal/chitwan.jpg" alt="Red Beach" className="img-fluid" />
                   </div>
                   <div className="attraction-content">
                     <h4>Red Beach</h4>
@@ -92,7 +92,7 @@ export default function DestinationDetails() {
               <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="300">
                 <div className="attraction-item">
                   <div className="attraction-image">
-                    <img src="/assets/img/travel/destination-12.webp" alt="Akrotiri Ruins" className="img-fluid" />
+                    <img src="/assets/nepal/pokhara.jpg" alt="Akrotiri Ruins" className="img-fluid" />
                   </div>
                   <div className="attraction-content">
                     <h4>Akrotiri Archaeological Site</h4>
@@ -103,7 +103,7 @@ export default function DestinationDetails() {
               <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
                 <div className="attraction-item">
                   <div className="attraction-image">
-                    <img src="/assets/img/travel/destination-15.webp" alt="Fira Town" className="img-fluid" />
+                    <img src="/assets/nepal/rara.jpg" alt="Fira Town" className="img-fluid" />
                   </div>
                   <div className="attraction-content">
                     <h4>Fira Town</h4>
@@ -114,7 +114,7 @@ export default function DestinationDetails() {
               <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
                 <div className="attraction-item">
                   <div className="attraction-image">
-                    <img src="/assets/img/travel/destination-18.webp" alt="Wine Tasting" className="img-fluid" />
+                    <img src="/assets/nepal/lumbini.jpg" alt="Wine Tasting" className="img-fluid" />
                   </div>
                   <div className="attraction-content">
                     <h4>Santo Wines Winery</h4>
@@ -125,7 +125,7 @@ export default function DestinationDetails() {
               <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="300">
                 <div className="attraction-item">
                   <div className="attraction-image">
-                    <img src="/assets/img/travel/destination-9.webp" alt="Volcano Tour" className="img-fluid" />
+                    <img src="/assets/nepal/nagarkot.jpg" alt="Volcano Tour" className="img-fluid" />
                   </div>
                   <div className="attraction-content">
                     <h4>Nea Kameni Volcano</h4>
@@ -140,15 +140,15 @@ export default function DestinationDetails() {
           <div className="tours-section" data-aos="fade-up" data-aos-delay="400">
             <div className="section-header">
               <h2>Available Tours &amp; Experiences</h2>
-              <p>Choose from our carefully curated selection of Santorini adventures</p>
+              <p>Choose from our carefully curated selection of Pokhara adventures</p>
             </div>
             <div className="row gy-4">
               <div className="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div className="tour-card">
                   <div className="tour-image">
-                    <img src="/assets/img/travel/tour-5.webp" alt="Sunset Cruise" className="img-fluid" />
+                    <img src="/assets/nepal/rara.jpg" alt="Sunset Cruise" className="img-fluid" />
                     <div className="tour-price">
-                      <span>$129</span>
+                      <span>Rs 129</span>
                     </div>
                   </div>
                   <div className="tour-content">
@@ -156,7 +156,7 @@ export default function DestinationDetails() {
                       <span className="duration"><i className="bi bi-clock"></i> 5 hours</span>
                       <span className="rating"><i className="bi bi-star-fill"></i> 4.8</span>
                     </div>
-                    <h4>Santorini Sunset Cruise</h4>
+                    <h4>Pokhara Sunset Cruise</h4>
                     <p>Sail around the caldera while enjoying a magnificent sunset, with dinner and wine included.</p>
                     <a href="#" className="btn-tour">Book Now</a>
                   </div>
@@ -165,9 +165,9 @@ export default function DestinationDetails() {
               <div className="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div className="tour-card">
                   <div className="tour-image">
-                    <img src="/assets/img/travel/tour-12.webp" alt="Wine Tour" className="img-fluid" />
+                    <img src="/assets/nepal/trekking.jpg" alt="Wine Tour" className="img-fluid" />
                     <div className="tour-price">
-                      <span>$95</span>
+                      <span>Rs 95</span>
                     </div>
                   </div>
                   <div className="tour-content">
@@ -176,7 +176,7 @@ export default function DestinationDetails() {
                       <span className="rating"><i className="bi bi-star-fill"></i> 4.9</span>
                     </div>
                     <h4>Wine Tasting &amp; Cultural Tour</h4>
-                    <p>Discover the unique terroir of Santorini with visits to traditional wineries and historical sites.</p>
+                    <p>Discover the unique terroir of Pokhara with visits to traditional wineries and historical sites.</p>
                     <a href="#" className="btn-tour">Book Now</a>
                   </div>
                 </div>
@@ -184,9 +184,9 @@ export default function DestinationDetails() {
               <div className="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
                 <div className="tour-card">
                   <div className="tour-image">
-                    <img src="/assets/img/travel/tour-18.webp" alt="Photography Tour" className="img-fluid" />
+                    <img src="/assets/nepal/mustang.jpg" alt="Photography Tour" className="img-fluid" />
                     <div className="tour-price">
-                      <span>$155</span>
+                      <span>Rs 155</span>
                     </div>
                   </div>
                   <div className="tour-content">
@@ -212,7 +212,7 @@ export default function DestinationDetails() {
             <div className="map-container">
               <div className="map-embed">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50234.23984454287!2d25.375799!3d36.393156!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1499ce86adfd9ff7%3A0xb2a761f740d68afc!2sSantorini%2C%20Greece!5e0!3m2!1sen!2sus!4v1647887432123!5m2!1sen!2sus"
+                  src="https://www.google.com/maps?q=Pokhara,+Nepal&output=embed"
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
@@ -243,7 +243,7 @@ export default function DestinationDetails() {
           <div className="practical-info" data-aos="fade-up" data-aos-delay="600">
             <div className="section-header">
               <h2>Essential Travel Information</h2>
-              <p>Everything you need to know for your Santorini adventure</p>
+              <p>Everything you need to know for your Pokhara adventure</p>
             </div>
             <div className="row gy-4">
               <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
@@ -261,7 +261,7 @@ export default function DestinationDetails() {
                     <i className="bi bi-thermometer-sun"></i>
                   </div>
                   <h4>Weather &amp; Climate</h4>
-                  <p>Mediterranean climate with hot, dry summers (75-85°F) and mild winters. Sea breeze provides natural cooling.</p>
+                  <p>Mild subtropical climate with warm summers (24-29°C) and cool, clear winters. Lake breezes keep the valley fresh.</p>
                 </div>
               </div>
               <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
@@ -308,33 +308,33 @@ export default function DestinationDetails() {
           <div className="gallery-section" data-aos="fade-up" data-aos-delay="700">
             <div className="section-header">
               <h2>Gallery</h2>
-              <p>Immerse yourself in the beauty of Santorini</p>
+              <p>Immerse yourself in the beauty of Pokhara</p>
             </div>
             <div className="gallery-slider swiper init-swiper" ref={galleryRef}>
               <div className="swiper-wrapper">
                 <div className="swiper-slide">
                   <div className="gallery-item">
-                    <img src="/assets/img/travel/misc-5.webp" alt="Santorini View" className="img-fluid" />
+                    <img src="/assets/nepal/chitwan.jpg" alt="Pokhara View" className="img-fluid" />
                   </div>
                 </div>
                 <div className="swiper-slide">
                   <div className="gallery-item">
-                    <img src="/assets/img/travel/misc-12.webp" alt="Santorini Architecture" className="img-fluid" />
+                    <img src="/assets/nepal/pokhara.jpg" alt="Pokhara Architecture" className="img-fluid" />
                   </div>
                 </div>
                 <div className="swiper-slide">
                   <div className="gallery-item">
-                    <img src="/assets/img/travel/misc-8.webp" alt="Santorini Sunset" className="img-fluid" />
+                    <img src="/assets/nepal/rhino.jpg" alt="Pokhara Sunset" className="img-fluid" />
                   </div>
                 </div>
                 <div className="swiper-slide">
                   <div className="gallery-item">
-                    <img src="/assets/img/travel/misc-15.webp" alt="Santorini Beach" className="img-fluid" />
+                    <img src="/assets/nepal/river.jpg" alt="Pokhara Beach" className="img-fluid" />
                   </div>
                 </div>
                 <div className="swiper-slide">
                   <div className="gallery-item">
-                    <img src="/assets/img/travel/misc-3.webp" alt="Santorini Culture" className="img-fluid" />
+                    <img src="/assets/nepal/momo.jpg" alt="Pokhara Culture" className="img-fluid" />
                   </div>
                 </div>
               </div>
@@ -346,8 +346,8 @@ export default function DestinationDetails() {
           <div className="cta-section" data-aos="fade-up" data-aos-delay="800">
             <div className="row">
               <div className="col-lg-8 mx-auto text-center">
-                <h2>Ready to Experience Santorini?</h2>
-                <p>Let our travel experts help you create the perfect Santorini itinerary tailored to your interests and budget.</p>
+                <h2>Ready to Experience Pokhara?</h2>
+                <p>Let our travel experts help you create the perfect Pokhara itinerary tailored to your interests and budget.</p>
                 <div className="cta-buttons">
                   <a href="#" className="btn btn-primary">View All Tours</a>
                   <a href="#" className="btn btn-outline">Contact Travel Expert</a>

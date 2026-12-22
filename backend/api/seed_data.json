@@ -1,689 +1,711 @@
 {
   "stats": [
     {
-      "value": 1200,
+      "value": 3500,
       "label": "Happy Travelers"
     },
     {
-      "value": 85,
-      "label": "Countries Covered"
+      "value": 45,
+      "label": "Trekking Routes"
     },
     {
-      "value": 15,
+      "value": 12,
       "label": "Years Experience"
     }
   ],
   "features": [
     {
       "title": "Local Experts",
-      "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam.",
+      "description": "Born and raised in the Himalaya, our guides know every trail, teahouse and viewpoint across Nepal's seven provinces.",
       "icon": "bi bi-people-fill"
     },
     {
       "title": "Safe & Secure",
-      "description": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum.",
+      "description": "Licensed trekking agencies, insured teams, satellite communication and altitude-trained guides on every Himalayan journey.",
       "icon": "bi bi-shield-check"
     },
     {
       "title": "Best Prices",
-      "description": "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet consectetur adipisci velit.",
+      "description": "Transparent Nepali rupee pricing with no hidden fees, from Kathmandu Valley tours to full Everest expeditions.",
       "icon": "bi bi-cash"
     },
     {
       "title": "24/7 Support",
-      "description": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam nisi.",
+      "description": "Our Thamel office and field teams stay reachable around the clock, before, during and after your journey.",
       "icon": "bi bi-headset"
     },
     {
-      "title": "Global Destinations",
-      "description": "Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae.",
+      "title": "Himalayan Destinations",
+      "description": "From Everest, Annapurna and Langtang to Chitwan's jungles, Lumbini's monasteries and the lakes of Rara.",
       "icon": "bi bi-geo-alt-fill"
     },
     {
       "title": "Premium Experience",
-      "description": "Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim.",
+      "description": "Carefully chosen teahouses, heritage hotels and private transfers so you can focus on the mountains.",
       "icon": "bi bi-star-fill"
     }
   ],
   "testimonials": [
     {
-      "name": "Saul Goodman",
-      "role": "Ceo & Founder",
-      "message": "Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.",
+      "name": "Suman Shrestha",
+      "role": "Managing Director, Kathmandu",
+      "message": "NepalYatra organised our family trip from Kathmandu to Chitwan and Pokhara. Every transfer was on time and the guides were wonderful with our children.",
+      "image": "/assets/img/person/person-m-7.webp"
+    },
+    {
+      "name": "Anjali Gurung",
+      "role": "Travel Photographer",
+      "message": "I have photographed all over Nepal, and the sunrise they planned at Nagarkot was one of the most beautiful mornings I have ever captured.",
+      "image": "/assets/img/person/person-f-8.webp"
+    },
+    {
+      "name": "Bijay Thapa",
+      "role": "Founder, Thamel Crafts",
+      "message": "We send every visiting business partner on their city heritage tour. Professional, punctual and deeply knowledgeable about Nepali culture.",
       "image": "/assets/img/person/person-m-9.webp"
     },
     {
-      "name": "Sara Wilsson",
-      "role": "Designer",
-      "message": "Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.",
+      "name": "Pooja Adhikari",
+      "role": "Software Engineer, Lalitpur",
+      "message": "The Annapurna Circuit was the best twelve days of my life. Our guide handled every permit and made sure the whole group acclimatised safely.",
       "image": "/assets/img/person/person-f-5.webp"
     },
     {
-      "name": "Jena Karlis",
-      "role": "Store Owner",
-      "message": "Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.",
-      "image": "/assets/img/person/person-f-12.webp"
-    },
-    {
-      "name": "Matt Brandon",
-      "role": "Freelancer",
-      "message": "Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.",
+      "name": "Hari Lama",
+      "role": "Expedition Guide",
+      "message": "As a guide myself, I am picky about operators. Their safety standards, porter treatment and honest pricing stand out in the Nepali industry.",
       "image": "/assets/img/person/person-m-12.webp"
-    },
-    {
-      "name": "John Larson",
-      "role": "Entrepreneur",
-      "message": "Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.",
-      "image": "/assets/img/person/person-m-13.webp"
     }
   ],
   "home_tours": [
     {
-      "title": "Serene Beach Retreat",
-      "summary": "Mauris ipsum neque, cursus ac ipsum at, iaculis facilisis ligula. Suspendisse non sapien vel enim cursus semper.",
-      "image": "/assets/img/travel/tour-1.webp",
+      "title": "Everest Base Camp Trek",
+      "summary": "Fly to Lukla and follow the Dudh Koshi through Namche, Tengboche and Dingboche to the foot of the world's highest mountain.",
+      "image": "/assets/nepal/everest-base-camp.jpg",
       "badge": "Top Rated",
       "badge_type": "accent",
-      "price": 2150.0,
-      "duration_days": 8,
-      "group_size": 6,
+      "price": 185000,
+      "duration_days": 14,
+      "group_size": 12,
       "highlights": [
-        "Maldives",
-        "Seychelles",
-        "Bora Bora"
-      ],
-      "rating": 4.8,
-      "reviews_count": 95
-    },
-    {
-      "title": "Arctic Wilderness Expedition",
-      "summary": "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec dictum non massa nec fermentum.",
-      "image": "/assets/img/travel/tour-2.webp",
-      "badge": "Only 3 Spots!",
-      "badge_type": "limited",
-      "price": 5700.0,
-      "duration_days": 10,
-      "group_size": 8,
-      "highlights": [
-        "Greenland",
-        "Iceland",
-        "Norway"
-      ],
-      "rating": 4.6,
-      "reviews_count": 55
-    },
-    {
-      "title": "Sahara Desert Discovery",
-      "summary": "Pellentesque euismod tincidunt turpis ac tristique. Phasellus vitae lacus in enim mollis facilisis vel quis ex. In hac habitasse platea dictumst.",
-      "image": "/assets/img/travel/tour-4.webp",
-      "badge": "Newly Added",
-      "badge_type": "new",
-      "price": 1400.0,
-      "duration_days": 5,
-      "group_size": 10,
-      "highlights": [
-        "Morocco",
-        "Egypt",
-        "Dubai"
+        "Lukla",
+        "Namche Bazaar",
+        "Kalapatthar"
       ],
       "rating": 4.9,
-      "reviews_count": 72
+      "reviews_count": 128
     },
     {
-      "title": "Mediterranean Coastal Cruise",
-      "summary": "Nullam lacinia justo eget ex sodales, vel finibus orci aliquet. Donec auctor, elit ut molestie gravida, magna mi molestie nisi.",
-      "image": "/assets/img/travel/tour-5.webp",
-      "badge": "Popular Choice",
-      "badge_type": "accent",
-      "price": 1980.0,
-      "duration_days": 9,
-      "group_size": 15,
-      "highlights": [
-        "Greece",
-        "Croatia",
-        "Italy"
-      ],
-      "rating": 4.7,
-      "reviews_count": 110
-    },
-    {
-      "title": "Amazon Rainforest Trek",
-      "summary": "Quisque dictum felis eu tortor mollis, quis tincidunt arcu pharetra. A pellentesque sit amet, consectetur adipiscing elit.",
-      "image": "/assets/img/travel/tour-6.webp",
-      "badge": "Eco-Friendly",
-      "badge_type": "cultural",
-      "price": 2650.0,
+      "title": "Annapurna Circuit Trek",
+      "summary": "Cross the Thorong La pass, explore Manang and descend into the sacred Muktinath valley on Nepal's classic teahouse trek.",
+      "image": "/assets/nepal/annapurna.jpg",
+      "badge": "Only 3 Spots!",
+      "badge_type": "limited",
+      "price": 142000,
       "duration_days": 12,
       "group_size": 10,
       "highlights": [
-        "Brazil",
-        "Ecuador",
-        "Peru"
+        "Manang",
+        "Thorong La",
+        "Muktinath"
       ],
-      "rating": 4.5,
-      "reviews_count": 88
+      "rating": 4.8,
+      "reviews_count": 96
     },
     {
-      "title": "Patagonian Peaks & Glaciers",
-      "summary": "Vivamus eget semper neque. Ut porttitor mi at odio egestas, non vestibulum est malesuada. Nunc facilisis in felis eget efficitur.",
-      "image": "/assets/img/travel/tour-8.webp",
-      "badge": "Adventure Seekers",
-      "badge_type": "adventure",
-      "price": 3950.0,
-      "duration_days": 14,
-      "group_size": 10,
+      "title": "Kathmandu Valley Heritage Tour",
+      "summary": "Seven UNESCO sites in five days: Kathmandu, Patan and Bhaktapur Durbar Squares, Swayambhunath, Boudhanath and Pashupatinath.",
+      "image": "/assets/nepal/patan.jpg",
+      "badge": "Newly Added",
+      "badge_type": "new",
+      "price": 45000,
+      "duration_days": 5,
+      "group_size": 15,
       "highlights": [
-        "Argentina",
-        "Chile",
-        "Ushuaia"
+        "Kathmandu",
+        "Patan",
+        "Bhaktapur"
+      ],
+      "rating": 4.7,
+      "reviews_count": 64
+    },
+    {
+      "title": "Chitwan Jungle Safari",
+      "summary": "Canoe the Rapti river, track one-horned rhinos and spot crocodiles, deer and birds in Nepal's first national park.",
+      "image": "/assets/nepal/rhino.jpg",
+      "badge": "Popular Choice",
+      "badge_type": "accent",
+      "price": 38000,
+      "duration_days": 3,
+      "group_size": 8,
+      "highlights": [
+        "Sauraha",
+        "Rapti River",
+        "Tharu Village"
       ],
       "rating": 4.9,
-      "reviews_count": 60
+      "reviews_count": 87
+    },
+    {
+      "title": "Pokhara Lakeside Escape",
+      "summary": "Relax by Phewa Lake with sunrise at Sarangkot, the World Peace Pagoda, Davis Falls and a day of paragliding over the valley.",
+      "image": "/assets/nepal/pokhara.jpg",
+      "badge": "",
+      "badge_type": "accent",
+      "price": 55000,
+      "duration_days": 6,
+      "group_size": 12,
+      "highlights": [
+        "Phewa Lake",
+        "Sarangkot",
+        "World Peace Pagoda"
+      ],
+      "rating": 4.6,
+      "reviews_count": 72
+    },
+    {
+      "title": "Upper Mustang Trek",
+      "summary": "Journey behind the Himalaya into the walled city of Lo Manthang, ancient caves and the wind-carved cliffs of the Forbidden Kingdom.",
+      "image": "/assets/nepal/mustang.jpg",
+      "badge": "Adventure Seekers",
+      "badge_type": "adventure",
+      "price": 165000,
+      "duration_days": 10,
+      "group_size": 8,
+      "highlights": [
+        "Lo Manthang",
+        "Kagbeni",
+        "Marpha"
+      ],
+      "rating": 4.8,
+      "reviews_count": 41
     }
   ],
   "home_destinations": [
     {
-      "name": "Tropical Paradise",
-      "country": "Maldives",
-      "tagline": "Pristine beaches, crystal-clear waters, and luxury overwater villas await in this tropical paradise destination.",
-      "description": "Pristine beaches, crystal-clear waters, and luxury overwater villas await in this tropical paradise destination.",
-      "image": "/assets/img/travel/destination-3.webp",
+      "name": "Everest Region",
+      "country": "Khumbu, Koshi Province",
+      "tagline": "Sherpa villages, monasteries and the highest mountain on Earth.",
+      "description": "Sherpa villages, monasteries and the highest mountain on Earth, with 22 curated trekking packages from Lukla to Base Camp.",
+      "image": "/assets/nepal/everest.jpg",
       "tag": "Popular Choice",
+      "badge": "",
+      "badge_style": "",
       "tours_count": 22,
       "rating": 4.9,
       "reviews_count": 412,
-      "starting_price": 2150.0,
+      "starting_price": 185000,
       "featured": true
     },
     {
-      "name": "Mountain Adventure",
-      "country": "Nepal",
-      "tagline": "Breathtaking Himalayan peaks and ancient Buddhist temples create an unforgettable spiritual journey.",
-      "description": "Breathtaking Himalayan peaks and ancient Buddhist temples create an unforgettable spiritual journey.",
-      "image": "/assets/img/travel/destination-7.webp",
+      "name": "Annapurna Circuit",
+      "country": "Gandaki Province",
+      "tagline": "The classic teahouse trek around the Annapurna massif.",
+      "description": "The classic teahouse trek around the Annapurna massif, from subtropical valleys to the high pass of Thorong La.",
+      "image": "/assets/nepal/annapurna.jpg",
       "tag": "",
       "badge": "Best Value",
       "badge_style": "",
       "tours_count": 16,
       "rating": 4.8,
-      "starting_price": 1420.0,
+      "reviews_count": 238,
+      "starting_price": 142000,
       "featured": true
     },
     {
-      "name": "Cultural Heritage",
-      "country": "Peru",
-      "tagline": "Discover ancient civilizations, colorful markets, and archaeological wonders in the heart of South America.",
-      "description": "Discover ancient civilizations, colorful markets, and archaeological wonders in the heart of South America.",
-      "image": "/assets/img/travel/destination-11.webp",
+      "name": "Kathmandu Valley",
+      "country": "Bagmati Province",
+      "tagline": "Seven UNESCO World Heritage sites within an hour of Thamel.",
+      "description": "Seven UNESCO World Heritage sites, medieval squares and living temples within an hour of our Thamel office.",
+      "image": "/assets/nepal/kathmandu.jpg",
       "tag": "",
       "badge": "",
       "badge_style": "",
       "tours_count": 9,
       "rating": 4.7,
-      "starting_price": 980.0,
+      "reviews_count": 176,
+      "starting_price": 45000,
       "featured": true
     },
     {
-      "name": "Safari Experience",
-      "country": "Kenya",
-      "tagline": "Witness the Big Five and experience the great migration in Africa's most spectacular wildlife reserves.",
-      "description": "Witness the Big Five and experience the great migration in Africa's most spectacular wildlife reserves.",
-      "image": "/assets/img/travel/destination-16.webp",
+      "name": "Chitwan National Park",
+      "country": "Bagmati Province",
+      "tagline": "Rhinos, tigers and Tharu culture in the Terai.",
+      "description": "Rhinos, tigers, river dolphins and Tharu culture in the Terai lowlands, Nepal's first national park.",
+      "image": "/assets/nepal/chitwan.jpg",
       "tag": "",
       "badge": "Limited Spots",
       "badge_style": "limited",
       "tours_count": 11,
       "rating": 4.9,
-      "starting_price": 2750.0,
+      "reviews_count": 154,
+      "starting_price": 38000,
       "featured": true
     }
   ],
-  "blog_article": {
-    "title": "The Evolution of User Interface Design: From Skeuomorphism to Neumorphism",
-    "image": "/assets/img/blog/blog-hero-1.webp",
-    "paragraphs": [
-      "The journey of user interface design has been marked by significant shifts in aesthetic approaches, each era bringing its own unique perspective on how digital interfaces should look and feel.",
-      "From the early days of graphical user interfaces to today's sophisticated design systems, the evolution of UI design reflects not just technological advancement, but also changing user expectations and cultural shifts in how we interact with digital products.",
-      "Design is not just what it looks like and feels like. Design is how it works.",
-      "Skeuomorphic design dominated the early years of digital interfaces, attempting to mirror real-world objects in digital form. This approach helped users transition from physical to digital interactions through familiar visual metaphors.",
-      "Detailed representations of materials like leather, metal, and paper",
-      "Digital elements mimicking their physical counterparts",
-      "As users became more comfortable with digital interfaces, design began moving towards simplification. Flat design emerged as a reaction to the ornate details of skeuomorphism, emphasizing clarity and efficiency.",
-      "Google's Material Design emerged as a comprehensive design system that combined the simplicity of flat design with subtle depth cues, creating a more intuitive user experience while maintaining modern aesthetics.",
-      "Surfaces and edges provide meaningful interaction cues",
-      "Deliberate color choices and intentional white space",
-      "Animation informs and reinforces user actions",
-      "Neumorphism represents the latest evolution in UI design, combining aspects of skeuomorphism with modern minimal aesthetics. This style creates soft, extruded surfaces that appear to emerge from the background."
-    ]
-  },
   "destinations": [
     {
-      "name": "Maldives",
-      "slug": "maldives",
-      "country": "Maldives",
-      "description": "A cluster of idyllic islands, boasting sapphire waters and charming overwater retreats.",
-      "image": "/assets/img/travel/destination-2.webp",
-      "tag": "Elysian",
-      "tag_style": "destination-tag luxury",
-      "tours_count": 15,
-      "starting_price": 2450.0,
-      "category": "coastal"
-    },
-    {
-      "name": "Rome, Italy",
-      "slug": "rome-italy",
-      "country": "Rome, Italy",
-      "description": "The timeless city, where ancient ruins meet breathtaking Renaissance artistry.",
-      "image": "/assets/img/travel/destination-4.webp",
-      "tag": "Historic",
+      "name": "Kathmandu Valley",
+      "slug": "kathmandu-valley",
+      "country": "Kathmandu Valley",
+      "description": "Ancient temples, royal squares and bustling bazaars in the heart of Nepal.",
+      "image": "/assets/nepal/kathmandu.jpg",
+      "tag": "Heritage",
       "tag_style": "destination-tag cultural",
       "tours_count": 18,
-      "starting_price": 1320.0,
-      "category": "historical"
+      "starting_price": 45000,
+      "category": "heritage"
     },
     {
-      "name": "Swiss Alps",
-      "slug": "swiss-alps",
-      "country": "Swiss Alps",
-      "description": "Grandiose peaks and unspoiled mountain hamlets await your discovery.",
-      "image": "/assets/img/travel/destination-6.webp",
-      "tag": "Alpine",
-      "tag_style": "destination-tag adventure",
-      "tours_count": 10,
-      "starting_price": 1980.0,
-      "category": "mountain"
-    },
-    {
-      "name": "Costa Rica",
-      "slug": "costa-rica",
-      "country": "Costa Rica",
-      "description": "Lush rainforests, abundant wildlife, and responsible eco-tourism experiences.",
-      "image": "/assets/img/travel/destination-8.webp",
-      "tag": "Eco-Venture",
-      "tag_style": "destination-tag nature",
-      "tours_count": 14,
-      "starting_price": 1650.0,
-      "category": "tropical"
-    },
-    {
-      "name": "Dubai, UAE",
-      "slug": "dubai-uae",
-      "country": "Dubai, UAE",
-      "description": "A dazzling skyline where futuristic visions meet authentic Arabian warmth.",
-      "image": "/assets/img/travel/destination-10.webp",
-      "tag": "Cosmopolitan",
-      "tag_style": "destination-tag modern",
-      "tours_count": 20,
-      "starting_price": 1470.0,
-      "category": "urban"
-    },
-    {
-      "name": "Amalfi Coast",
-      "slug": "amalfi-coast",
-      "country": "Amalfi Coast",
-      "description": "Striking cliffs and picturesque villages perched above the cerulean Mediterranean.",
-      "image": "/assets/img/travel/destination-12.webp",
-      "tag": "Enchanting",
-      "tag_style": "destination-tag romantic",
-      "tours_count": 13,
-      "starting_price": 1850.0,
-      "category": "coastal"
-    },
-    {
-      "name": "Thailand",
-      "slug": "thailand",
-      "country": "Thailand",
-      "description": "Gilded temples, pristine beaches, and bustling street markets await.",
-      "image": "/assets/img/travel/destination-14.webp",
-      "tag": "Vibrant",
+      "name": "Pokhara",
+      "slug": "pokhara",
+      "country": "Pokhara",
+      "description": "Lakeside calm beneath the Annapurna range, gateway to Nepal's finest short treks.",
+      "image": "/assets/nepal/pokhara.jpg",
+      "tag": "Lakeside",
       "tag_style": "destination-tag popular",
-      "tours_count": 22,
-      "starting_price": 1100.0,
-      "category": "tropical"
+      "tours_count": 14,
+      "starting_price": 32000,
+      "category": "lakes"
     },
     {
-      "name": "Nepal Himalayas",
-      "slug": "nepal-himalayas",
-      "country": "Nepal Himalayas",
-      "description": "Home to the world's highest peaks and ancient, serene Buddhist sanctuaries.",
-      "image": "/assets/img/travel/destination-16.webp",
-      "tag": "Ascent",
-      "tag_style": "destination-tag trekking",
-      "tours_count": 8,
-      "starting_price": 2300.0,
+      "name": "Everest Region",
+      "slug": "everest-region",
+      "country": "Everest Region",
+      "description": "Sherpa hospitality, high monasteries and trails toward the roof of the world.",
+      "image": "/assets/nepal/everest.jpg",
+      "tag": "Himalayan",
+      "tag_style": "destination-tag adventure",
+      "tours_count": 22,
+      "starting_price": 185000,
       "category": "mountain"
     },
     {
-      "name": "Egypt",
-      "slug": "egypt",
-      "country": "Egypt",
-      "description": "The eternal wonders of pharaohs and the majestic flow of the River Nile.",
-      "image": "/assets/img/travel/destination-18.webp",
-      "tag": "Timeless",
-      "tag_style": "destination-tag ancient",
+      "name": "Annapurna Region",
+      "slug": "annapurna-region",
+      "country": "Annapurna Region",
+      "description": "Diverse trails circling some of the most dramatic peaks in the Himalaya.",
+      "image": "/assets/nepal/annapurna.jpg",
+      "tag": "Trekking",
+      "tag_style": "destination-tag trekking",
       "tours_count": 16,
-      "starting_price": 1750.0,
-      "category": "historical"
+      "starting_price": 142000,
+      "category": "mountain"
     },
     {
-      "name": "Singapore",
-      "slug": "singapore",
-      "country": "Singapore",
-      "description": "A modern garden city, celebrated for its bold architecture and diverse culinary scene.",
-      "image": "/assets/img/travel/destination-20.webp",
-      "tag": "Family-Friendly",
-      "tag_style": "destination-tag family",
-      "tours_count": 17,
-      "starting_price": 1399.0,
-      "category": "urban"
+      "name": "Chitwan National Park",
+      "slug": "chitwan-national-park",
+      "country": "Chitwan National Park",
+      "description": "Jungle safaris, rhinos and Tharu villages in the subtropical Terai.",
+      "image": "/assets/nepal/chitwan.jpg",
+      "tag": "Wildlife",
+      "tag_style": "destination-tag nature",
+      "tours_count": 11,
+      "starting_price": 38000,
+      "category": "wildlife"
+    },
+    {
+      "name": "Lumbini",
+      "slug": "lumbini",
+      "country": "Lumbini",
+      "description": "The birthplace of Buddha, a serene monastic zone with temples from across Asia.",
+      "image": "/assets/nepal/lumbini.jpg",
+      "tag": "Sacred",
+      "tag_style": "destination-tag ancient",
+      "tours_count": 7,
+      "starting_price": 28000,
+      "category": "heritage"
+    },
+    {
+      "name": "Bhaktapur",
+      "slug": "bhaktapur",
+      "country": "Bhaktapur",
+      "description": "A medieval city of carved wood, pottery squares and Newari feasts.",
+      "image": "/assets/nepal/bhaktapur.jpg",
+      "tag": "Medieval",
+      "tag_style": "destination-tag cultural",
+      "tours_count": 9,
+      "starting_price": 22000,
+      "category": "heritage"
+    },
+    {
+      "name": "Upper Mustang",
+      "slug": "upper-mustang",
+      "country": "Upper Mustang",
+      "description": "The Forbidden Kingdom, a trans-Himalayan desert of caves, cliffs and walled Lo Manthang.",
+      "image": "/assets/nepal/mustang.jpg",
+      "tag": "Remote",
+      "tag_style": "destination-tag adventure",
+      "tours_count": 6,
+      "starting_price": 165000,
+      "category": "mountain"
+    },
+    {
+      "name": "Rara Lake",
+      "slug": "rara-lake",
+      "country": "Rara Lake",
+      "description": "Nepal's largest lake, hidden in Mugu among pine forests and snow peaks.",
+      "image": "/assets/nepal/rara.jpg",
+      "tag": "Pristine",
+      "tag_style": "destination-tag nature",
+      "tours_count": 5,
+      "starting_price": 125000,
+      "category": "lakes"
+    },
+    {
+      "name": "Nagarkot",
+      "slug": "nagarkot",
+      "country": "Nagarkot",
+      "description": "Hilltop sunrise views stretching from Annapurna to Everest on clear mornings.",
+      "image": "/assets/nepal/nagarkot.jpg",
+      "tag": "Sunrise",
+      "tag_style": "destination-tag romantic",
+      "tours_count": 8,
+      "starting_price": 15000,
+      "category": "hill"
     }
   ],
   "tours_page": [
     {
-      "title": "Swiss Alps Adventure",
-      "summary": "Experience breathtaking mountain views and charming alpine villages in the heart of Switzerland.",
-      "image": "/assets/img/travel/tour-3.webp",
+      "title": "Langtang Valley Trek",
+      "summary": "Trek through bamboo forests and Tamang villages to Kyanjin Gompa with its yak cheese factory below Langtang Lirung.",
+      "image": "/assets/nepal/langtang.jpg",
       "badge": "",
       "badge_type": "accent",
-      "price": 749.0,
-      "duration_days": 6,
-      "group_size": 10,
-      "highlights": [],
-      "rating": 4.8,
-      "reviews_count": 124
-    },
-    {
-      "title": "Iceland Northern Lights",
-      "summary": "Chase the aurora borealis and explore ice caves, geysers, and dramatic waterfalls.",
-      "image": "/assets/img/travel/tour-11.webp",
-      "badge": "",
-      "badge_type": "accent",
-      "price": 1199.0,
+      "price": 75000,
       "duration_days": 8,
       "group_size": 10,
-      "highlights": [],
-      "rating": 4.9,
+      "highlights": [
+        "Kyanjin Gompa",
+        "Syabrubesi",
+        "Langtang Lirung"
+      ],
+      "rating": 4.7,
       "reviews_count": 89
     },
     {
-      "title": "Magical Morocco Tour",
-      "summary": "Discover ancient medinas, sahara desert, and vibrant markets in this exotic destination.",
-      "image": "/assets/img/travel/tour-18.webp",
+      "title": "Manaslu Circuit Trek",
+      "summary": "Circle the eighth-highest mountain in the world through remote Gurung villages and across the Larkya La pass.",
+      "image": "/assets/nepal/manaslu.jpg",
       "badge": "",
       "badge_type": "accent",
-      "price": 899.0,
-      "duration_days": 9,
-      "group_size": 10,
-      "highlights": [],
-      "rating": 4.7,
-      "reviews_count": 156
-    },
-    {
-      "title": "Peru Machu Picchu Trek",
-      "summary": "Hike the legendary Inca Trail and discover the lost city of Machu Picchu.",
-      "image": "/assets/img/travel/tour-5.webp",
-      "badge": "",
-      "badge_type": "accent",
-      "price": 1399.0,
-      "duration_days": 12,
-      "group_size": 10,
-      "highlights": [],
-      "rating": 4.9,
-      "reviews_count": 203
-    },
-    {
-      "title": "Vietnam Discovery",
-      "summary": "From bustling Hanoi to serene Ha Long Bay, explore Vietnam's diverse landscapes.",
-      "image": "/assets/img/travel/tour-26.webp",
-      "badge": "",
-      "badge_type": "accent",
-      "price": 679.0,
-      "duration_days": 10,
-      "group_size": 10,
-      "highlights": [],
-      "rating": 4.6,
-      "reviews_count": 178
-    },
-    {
-      "title": "Australia Highlights",
-      "summary": "Explore Sydney, Melbourne, and the Great Barrier Reef in this comprehensive tour.",
-      "image": "/assets/img/travel/tour-13.webp",
-      "badge": "",
-      "badge_type": "accent",
-      "price": 1799.0,
+      "price": 175000,
       "duration_days": 14,
-      "group_size": 10,
-      "highlights": [],
+      "group_size": 8,
+      "highlights": [
+        "Lho",
+        "Samagaon",
+        "Larkya La"
+      ],
       "rating": 4.8,
-      "reviews_count": 95
+      "reviews_count": 67
+    },
+    {
+      "title": "Mardi Himal Trek",
+      "summary": "A short, quiet ridge walk above Pokhara with close-up views of Machhapuchhre and Annapurna.",
+      "image": "/assets/nepal/mardi-himal.jpg",
+      "badge": "",
+      "badge_type": "accent",
+      "price": 48000,
+      "duration_days": 5,
+      "group_size": 12,
+      "highlights": [
+        "Deurali",
+        "Mardi Himal BC",
+        "Siding"
+      ],
+      "rating": 4.7,
+      "reviews_count": 54
+    },
+    {
+      "title": "Bhaktapur & Nagarkot Sunrise",
+      "summary": "Two days of Newari heritage in Bhaktapur followed by a Himalayan sunrise from Nagarkot's viewpoint.",
+      "image": "/assets/nepal/nagarkot.jpg",
+      "badge": "",
+      "badge_type": "accent",
+      "price": 18000,
+      "duration_days": 2,
+      "group_size": 15,
+      "highlights": [
+        "Bhaktapur",
+        "Nagarkot",
+        "Changunarayan"
+      ],
+      "rating": 4.5,
+      "reviews_count": 42
+    },
+    {
+      "title": "Rara Lake Trek",
+      "summary": "Far-western wilderness, alpine meadows and the turquoise water of Rara Lake, Nepal's largest lake.",
+      "image": "/assets/nepal/rara.jpg",
+      "badge": "",
+      "badge_type": "accent",
+      "price": 125000,
+      "duration_days": 9,
+      "group_size": 8,
+      "highlights": [
+        "Talcha",
+        "Mugu",
+        "Jumla"
+      ],
+      "rating": 4.9,
+      "reviews_count": 38
+    },
+    {
+      "title": "Boudhanath & Pashupatinath Walk",
+      "summary": "A guided cultural walk around Nepal's great stupa and the sacred ghats of Pashupatinath with a local historian.",
+      "image": "/assets/nepal/boudhanath.jpg",
+      "badge": "",
+      "badge_type": "accent",
+      "price": 7500,
+      "duration_days": 1,
+      "group_size": 15,
+      "highlights": [
+        "Boudhanath",
+        "Pashupatinath",
+        "Thamel"
+      ],
+      "rating": 4.6,
+      "reviews_count": 73
     }
   ],
   "gallery": [
     {
-      "image": "/assets/img/gallery/gallery-1.webp",
-      "title": "Natural Beauty",
+      "image": "/assets/nepal/everest.jpg",
+      "title": "Everest at Dawn",
       "category": "nature"
     },
     {
-      "image": "/assets/img/gallery/gallery-2.webp",
-      "title": "Urban Landscape",
+      "image": "/assets/nepal/patan.jpg",
+      "title": "Patan Durbar Square",
       "category": "architecture"
     },
     {
-      "image": "/assets/img/gallery/gallery-3.webp",
-      "title": "Candid Moments",
+      "image": "/assets/nepal/pokhara.jpg",
+      "title": "Phewa Lake",
+      "category": "nature"
+    },
+    {
+      "image": "/assets/nepal/boudhanath.jpg",
+      "title": "Boudhanath Stupa",
+      "category": "architecture"
+    },
+    {
+      "image": "/assets/nepal/rhino.jpg",
+      "title": "Chitwan Wildlife",
+      "category": "nature"
+    },
+    {
+      "image": "/assets/nepal/trekking.jpg",
+      "title": "On the Trail",
       "category": "people"
     },
     {
-      "image": "/assets/img/gallery/gallery-4.webp",
-      "title": "Wilderness",
-      "category": "nature"
-    },
-    {
-      "image": "/assets/img/gallery/gallery-5.webp",
-      "title": "Modern Design",
+      "image": "/assets/nepal/kathmandu.jpg",
+      "title": "Kathmandu Durbar Square",
       "category": "architecture"
     },
     {
-      "image": "/assets/img/gallery/gallery-6.webp",
-      "title": "Portrait Studies",
+      "image": "/assets/nepal/momo.jpg",
+      "title": "Momos of Nepal",
       "category": "people"
-    },
-    {
-      "image": "/assets/img/gallery/gallery-7.webp",
-      "title": "Serene Waters",
-      "category": "nature"
-    },
-    {
-      "image": "/assets/img/gallery/gallery-8.webp",
-      "title": "Historical Places",
-      "category": "architecture"
     }
   ],
   "blog_posts": [
     {
-      "title": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua",
-      "slug": "sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore-magna-a",
-      "excerpt": "Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-      "category": "Technology",
-      "date": "Apr. 14th, 2022",
-      "image": "/assets/img/blog/blog-post-9.webp"
+      "title": "Top 10 Treks in Nepal for First-Time Visitors",
+      "slug": "top-10-treks-in-nepal-for-first-time-visitors",
+      "excerpt": "From the classic Everest Base Camp trail to the quiet ridges above Pokhara, here are the ten routes we recommend most often at our Thamel office.",
+      "category": "Trekking",
+      "date": "Nov. 18th, 2026",
+      "image": "/assets/nepal/everest.jpg"
     },
     {
-      "title": "Ut enim ad minim veniam quis nostrud exercitation",
-      "slug": "ut-enim-ad-minim-veniam-quis-nostrud-exercitation",
-      "excerpt": "",
-      "category": "Business",
-      "date": "Apr. 13th, 2022",
-      "image": "/assets/img/blog/blog-post-portrait-1.webp"
+      "title": "The Best Time to Visit Nepal: A Season-by-Season Guide",
+      "slug": "best-time-to-visit-nepal-season-guide",
+      "excerpt": "Autumn brings clear mountain views, spring adds rhododendron forests, and the monsoon transforms the Middle Hills. Here is when to plan each kind of trip.",
+      "category": "Travel Tips",
+      "date": "Oct. 30th, 2026",
+      "image": "/assets/nepal/annapurna.jpg"
     },
     {
-      "title": "Duis aute irure dolor in reprehenderit in voluptate",
-      "slug": "duis-aute-irure-dolor-in-reprehenderit-in-voluptate",
-      "excerpt": "",
-      "category": "Lifestyle",
-      "date": "Apr. 12th, 2022",
-      "image": "/assets/img/blog/blog-post-portrait-2.webp"
-    },
-    {
-      "title": "Excepteur sint occaecat cupidatat non proident",
-      "slug": "excepteur-sint-occaecat-cupidatat-non-proident",
-      "excerpt": "",
-      "category": "Tech",
-      "date": "Apr. 11th, 2022",
-      "image": "/assets/img/blog/blog-post-9.webp"
-    },
-    {
-      "title": "Sunt in culpa qui officia deserunt mollit anim",
-      "slug": "sunt-in-culpa-qui-officia-deserunt-mollit-anim",
-      "excerpt": "",
-      "category": "Sports",
-      "date": "Apr. 10th, 2022",
-      "image": "/assets/img/blog/blog-post-3.webp"
-    },
-    {
-      "title": "Id est laborum et dolorum fuga et harum quidem",
-      "slug": "id-est-laborum-et-dolorum-fuga-et-harum-quidem",
-      "excerpt": "",
+      "title": "A Day at Boudhanath: Nepal's Living Buddhist Heart",
+      "slug": "a-day-at-boudhanath",
+      "excerpt": "Butter lamps, prayer wheels, rooftop cafes and the daily rhythm of one of the largest stupas in the world.",
       "category": "Culture",
-      "date": "Apr. 9th, 2022",
-      "image": "/assets/img/blog/blog-post-6.webp"
+      "date": "Oct. 12th, 2026",
+      "image": "/assets/nepal/boudhanath.jpg"
+    },
+    {
+      "title": "Chitwan Safari: What to Expect on Your First Jungle Trip",
+      "slug": "chitwan-safari-what-to-expect",
+      "excerpt": "Rhinos on the riverbank, mugger crocodiles, and Tharu dances in the evening - a practical guide to three days in the Terai.",
+      "category": "Wildlife",
+      "date": "Sep. 25th, 2026",
+      "image": "/assets/nepal/rhino.jpg"
+    },
+    {
+      "title": "Kathmandu Valley in 48 Hours: Temples, Food and Markets",
+      "slug": "kathmandu-valley-in-48-hours",
+      "excerpt": "How to spend two perfect days between Durbar Square, Boudhanath, Swayambhunath and the momo shops of Thamel.",
+      "category": "City Guides",
+      "date": "Sep. 8th, 2026",
+      "image": "/assets/nepal/kathmandu.jpg"
+    },
+    {
+      "title": "Packing for the Himalayas: A Practical Checklist",
+      "slug": "packing-for-the-himalayas",
+      "excerpt": "Layers, boots, permits and the small things every trekker forgets - prepared by our guide team in Kathmandu.",
+      "category": "Trekking",
+      "date": "Aug. 21st, 2026",
+      "image": "/assets/nepal/langtang.jpg"
     }
   ],
+  "blog_article": {
+    "title": "Acclimatization on the Everest Trail: A Practical Guide",
+    "image": "/assets/nepal/everest-base-camp.jpg",
+    "paragraphs": [
+      "Altitude is the one part of an Everest trek you cannot rush. Most itineraries from Lukla to Base Camp spend eight to ten walking days gaining roughly 2,600 metres, and the schedule exists for good reason: your body needs time to adjust to thinner air.",
+      "The golden rule on the trail is to climb high and sleep low. A rest day in Namche Bazaar (3,440 m), where many trekkers first feel the altitude, can include a short hike up to the Everest View Hotel before returning down to sleep.",
+      "Our guides watch for the early signs: a headache that does not fade with water, unusual breathlessness at rest, poor appetite or disturbed sleep. Mild symptoms are managed with rest, hydration and slower ascent. Serious symptoms mean descent, and our team is trained to make that call early.",
+      "Drink three to four litres of fluids a day, go easy on alcohol, and eat even when appetite disappears - dal bhat fuels the climb better than any energy bar. Diamox is an option for some travellers; discuss it with your doctor before leaving Kathmandu.",
+      "We build two acclimatization days into every Everest itinerary and keep oxygen and a satellite phone with the group. The result is a safer, more enjoyable trek - and a much better sunrise at Kalapatthar."
+    ]
+  },
   "faqs": [
     {
-      "question": "How do I create a new account?",
-      "answer": "Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Donec sollicitudin molestie malesuada. Vestibulum ac diam sit amet quam vehicula elementum. Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.",
+      "question": "Do I need a visa to visit Nepal?",
+      "answer": "Most visitors can obtain a visa on arrival at Tribhuvan International Airport or online in advance. Bring a passport valid for six months and a recent photo; the standard tourist visa is USD 30 for 15 days, USD 50 for 30 days or USD 125 for 90 days, payable on arrival.",
       "category": "General Inquiries"
     },
     {
-      "question": "What are the system requirements?",
-      "answer": "Vivamus suscipit tortor eget felis porttitor volutpat. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui.",
+      "question": "What is the best time of year to visit Nepal?",
+      "answer": "Autumn (September to November) and spring (March to May) offer the clearest mountain views and the best trekking weather. Winter is quiet and cold at altitude, while the monsoon (June to August) suits cultural trips, rafting and the Terai.",
       "category": "General Inquiries"
     },
     {
-      "question": "Can I access my data offline?",
-      "answer": "Nulla quis lorem ut libero malesuada feugiat. Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui. Nulla porttitor accumsan tincidunt. Quisque velit nisi, pretium ut lacinia in, elementum id enim.",
+      "question": "Is Nepal safe for travellers?",
+      "answer": "Nepal is generally one of the safest countries in the region, with warm and welcoming people. As anywhere, watch your belongings in crowded areas, use registered taxis or ride apps, and follow our guides' advice in the mountains.",
       "category": "General Inquiries"
     },
     {
-      "question": "How do I report a bug or issue?",
-      "answer": "Pellentesque in ipsum id orci porta dapibus. Nulla quis lorem ut libero malesuada feugiat. Donec sollicitudin molestie malesuada. Sed porttitor lectus nibh.",
-      "category": "General Inquiries"
+      "question": "Do I need a guide to go trekking?",
+      "answer": "Since 2023 the Government of Nepal requires trekkers to walk with a licensed guide in most major trekking areas, and our packages always include one. Guides carry the TIMS card and permit paperwork, arrange teahouses and monitor your health on the trail.",
+      "category": "Trekking & Permits"
     },
     {
-      "question": "What is your data privacy policy?",
-      "answer": "Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Vestibulum ac diam sit amet quam vehicula elementum. Sed porttitor lectus nibh.",
-      "category": "General Inquiries"
+      "question": "Which permits are required for Everest and Annapurna treks?",
+      "answer": "Everest treks need the Khumbu Pasang Lhamu Rural Municipality permit, a Sagarmatha National Park entry permit and a TIMS card. Annapurna treks need an ACAP permit and a TIMS card, plus special permits for restricted areas such as Upper Mustang or Manaslu. We handle all of these for you.",
+      "category": "Trekking & Permits"
     },
     {
-      "question": "How do I reset my password?",
-      "answer": "Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus. Nulla quis lorem ut libero malesuada feugiat.",
-      "category": "Account Services"
+      "question": "How do you handle altitude sickness?",
+      "answer": "Our itineraries include built-in acclimatization days, guides are trained to recognise symptoms, and we carry a pulse oximeter, oxygen and a satellite phone on high-altitude treks. We never hesitate to descend if someone's health is at risk.",
+      "category": "Trekking & Permits"
     },
     {
-      "question": "How to update account information?",
-      "answer": "Donec rutrum congue leo eget malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi.",
-      "category": "Account Services"
+      "question": "How fit do I need to be?",
+      "answer": "If you can walk four to six hours with a light daypack on hilly ground, you are ready for most teahouse treks. Start training eight to ten weeks before you travel with stairs, hikes and cardio. Our team will match the route to your level.",
+      "category": "Trekking & Permits"
     },
     {
-      "question": "What payment methods are accepted?",
-      "answer": "Pellentesque in ipsum id orci porta dapibus. Sed porttitor lectus nibh. Cras ultricies ligula sed magna dictum porta. Curabitur aliquet quam id dui posuere blandit. Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus.",
-      "category": "Billing & Payments"
+      "question": "How do I book a tour?",
+      "answer": "Send us a request through the booking form on this site, email info@nepalyatra.com.np, or visit our Thamel office. We confirm availability within one working day and send an itinerary and invoice by email.",
+      "category": "Payments & Booking"
     },
     {
-      "question": "When will my payment be processed?",
-      "answer": "Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. Nulla porttitor accumsan tincidunt. Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Quisque velit nisi, pretium ut lacinia in.",
-      "category": "Billing & Payments"
+      "question": "What payment methods do you accept?",
+      "answer": "Bank transfer, eSewa, Khalti and major credit cards. A 20% deposit secures your booking and the balance is due before departure. All prices on this site are in Nepalese rupees (NPR).",
+      "category": "Payments & Booking"
     },
     {
-      "question": "Can I get a refund for my purchase?",
-      "answer": "Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Donec sollicitudin molestie malesuada.",
-      "category": "Billing & Payments"
+      "question": "What is your cancellation policy?",
+      "answer": "More than 30 days before departure: full refund minus a 5% processing fee. 15 to 30 days: 50% refund. Less than 15 days: the deposit is non-refundable. Domestic flight tickets are subject to airline rules.",
+      "category": "Payments & Booking"
     }
   ],
   "slider_testimonials": [
     {
-      "name": "Saul Goodman",
-      "role": "Client",
-      "heading": "Sed ut perspiciatis unde omnis",
-      "message": "Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.",
-      "message_second": "Beatae magnam dolore quia ipsum. Voluptatem totam et qui dolore dignissimos. Amet quia sapiente laudantium nihil illo et assumenda sit cupiditate. Nam perspiciatis perferendis minus consequatur. Enim ut eos quo.",
+      "name": "Suman Shrestha",
+      "role": "Managing Director, Kathmandu",
+      "heading": "They made our Everest trek unforgettable",
+      "message": "NepalYatra handled every detail of our Everest Base Camp trek, from the Lukla flight to teahouse bookings and acclimatization days. Our guide, Pemba, was extraordinary - patient, funny and deeply knowledgeable about the mountains.",
+      "message_second": "When one of our group started feeling altitude sickness, the team adjusted the itinerary immediately and stayed with us the whole way down. That kind of care is what separates a good operator from a great one.",
       "image": "/assets/img/person/person-m-7.webp"
     },
     {
-      "name": "Sara Wilsson",
-      "role": "Designer",
-      "heading": "Nemo enim ipsam voluptatem",
-      "message": "Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.",
-      "message_second": "Dolorem excepturi esse qui amet maxime quibusdam aut repellendus voluptatum. Corrupti enim a repellat cumque est laborum fuga consequuntur. Dolorem nostrum deleniti quas voluptatem iure dolorum rerum. Repudiandae doloribus ut repellat harum vero aut. Modi aut velit aperiam aspernatur odit ut vitae.",
+      "name": "Anjali Gurung",
+      "role": "Travel Photographer",
+      "heading": "Nepal through my lens, beautifully planned",
+      "message": "I have photographed all over Nepal, and the sunrise they planned at Nagarkot was one of the most beautiful mornings I have ever captured. Local drivers, warm teahouses and thoughtful timing made the whole trip effortless.",
+      "message_second": "What I appreciated most was how flexible the team was - golden hour matters to a photographer, and they reshuffled our days around the light without a single complaint.",
       "image": "/assets/img/person/person-f-8.webp"
     },
     {
-      "name": "Matt Brandon",
-      "role": "Freelancer",
-      "heading": "Labore nostrum eos impedit",
-      "message": "Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.",
-      "message_second": "Itaque ut explicabo vero occaecati est quam rerum sed. Numquam tempora aut aut quaerat quia illum. Nobis quia autem odit ipsam numquam. Doloribus sit sint corporis eius totam fuga. Hic nostrum suscipit corrupti nam expedita adipisci aut optio.",
+      "name": "Bijay Thapa",
+      "role": "Founder, Thamel Crafts",
+      "heading": "Warm people, flawless planning",
+      "message": "We send every visiting business partner on their Kathmandu Valley heritage tour. Professional, punctual and deeply knowledgeable about Newari culture and the stories behind each temple square.",
+      "message_second": "Their Thamel office is two minutes from my shop, and they still make it feel like a personal service every time. This is what Nepali hospitality should be.",
       "image": "/assets/img/person/person-m-9.webp"
     },
     {
-      "name": "Jena Karlis",
-      "role": "Store Owner",
-      "heading": "Impedit dolor facilis nulla",
-      "message": "Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.",
-      "message_second": "Omnis aspernatur accusantium qui delectus praesentium repellendus. Facilis sint odio aspernatur voluptas commodi qui qui qui pariatur. Corrupti deleniti itaque quaerat ipsum deleniti culpa tempora tempore. Et consequatur exercitationem hic aspernatur nobis est voluptatibus architecto laborum.",
-      "image": "/assets/img/person/person-f-10.webp"
+      "name": "Pooja Adhikari",
+      "role": "Software Engineer, Lalitpur",
+      "heading": "My Annapurna trek was a dream",
+      "message": "The Annapurna Circuit was the best twelve days of my life. Our guide handled every permit, kept the group together through Thorong La, and made sure we acclimatised properly before the pass.",
+      "message_second": "As a solo female traveller I felt safe and respected throughout. I am already planning my next trip with them - maybe Langtang in spring.",
+      "image": "/assets/img/person/person-f-5.webp"
     }
   ],
   "masonry_testimonials": [
     {
-      "name": "Rachel Bennett",
-      "role": "Strategy Director",
+      "name": "Nabin Joshi",
+      "role": "Teacher, Bhaktapur",
       "heading": "",
-      "message": "Implementing innovative strategies has revolutionized our approach to market challenges and competitive positioning.",
+      "message": "Our Bhaktapur day tour was superb - pottery squares, Newari lunch and a guide who brought every courtyard to life.",
+      "message_second": "",
+      "image": "/assets/img/person/person-m-6.webp"
+    },
+    {
+      "name": "Sabina Maharjan",
+      "role": "Designer, Patan",
+      "heading": "",
+      "message": "Well organised Chitwan safari with excellent naturalists. We saw rhinos, crocodiles and so many birds.",
       "message_second": "",
       "image": "/assets/img/person/person-f-7.webp"
     },
     {
-      "name": "Daniel Morgan",
-      "role": "Chief Innovation Officer",
+      "name": "Krishna Bhattarai",
+      "role": "Engineer, Butwal",
       "heading": "",
-      "message": "Exceptional service delivery and innovative solutions have transformed our business operations, leading to remarkable growth and enhanced customer satisfaction across all touchpoints.",
+      "message": "Transparent pricing in rupees and no surprise costs - exactly as promised for our Pokhara family trip.",
       "message_second": "",
-      "image": "/assets/img/person/person-m-7.webp"
+      "image": "/assets/img/person/person-m-10.webp"
     },
     {
-      "name": "Emma Thompson",
-      "role": "Digital Lead",
+      "name": "Laxmi Poudel",
+      "role": "Doctor, Pokhara",
       "heading": "",
-      "message": "Strategic partnership has enabled seamless digital transformation and operational excellence.",
-      "message_second": "",
-      "image": "/assets/img/person/person-f-8.webp"
-    },
-    {
-      "name": "Christopher Lee",
-      "role": "Technical Director",
-      "heading": "",
-      "message": "Professional expertise and dedication have significantly improved our project delivery timelines and quality metrics.",
-      "message_second": "",
-      "image": "/assets/img/person/person-m-8.webp"
-    },
-    {
-      "name": "Olivia Carter",
-      "role": "Product Manager",
-      "heading": "",
-      "message": "Collaborative approach and industry expertise have revolutionized our product development cycle, resulting in faster time-to-market and increased customer engagement levels.",
+      "message": "They took altitude safety seriously on our Langtang trek. Professional, kind and always reachable.",
       "message_second": "",
       "image": "/assets/img/person/person-f-9.webp"
     },
     {
-      "name": "Nathan Brooks",
-      "role": "UX Director",
+      "name": "Arjun Rai",
+      "role": "Student, Dharan",
       "heading": "",
-      "message": "Innovative approach to user experience design has significantly enhanced our platform's engagement metrics and customer retention rates.",
+      "message": "Affordable Mardi Himal package with a great group of fellow trekkers. The sunrise over Machhapuchhre was unreal.",
       "message_second": "",
-      "image": "/assets/img/person/person-m-13.webp"
+      "image": "/assets/img/person/person-m-11.webp"
+    },
+    {
+      "name": "Mina Tamang",
+      "role": "Chef, Kathmandu",
+      "heading": "",
+      "message": "Lumbini and the Terai in one smooth trip. Loved the monastery stays and the food recommendations!",
+      "message_second": "",
+      "image": "/assets/img/person/person-f-10.webp"
     }
   ]
 }

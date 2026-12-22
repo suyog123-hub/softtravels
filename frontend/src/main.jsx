@@ -10,6 +10,7 @@ import 'swiper/css/pagination'
 import 'swiper/css/navigation'
 import 'glightbox/dist/css/glightbox.min.css'
 import './assets/css/main.css'
+import './assets/css/nepal.css'
 
 import App from './App.jsx'
 

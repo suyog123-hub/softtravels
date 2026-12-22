@@ -51,7 +51,7 @@ export default function TourDetails() {
         return_date: range?.return_date ?? null,
         adults: form.travelers ? Number.parseInt(form.travelers, 10) : 1,
         children: 0,
-        tour_type: 'Mediterranean Adventure',
+        tour_type: 'Kathmandu, Pokhara & Chitwan Explorer',
         message: form.message,
       })
       setStatus('sent')
@@ -72,13 +72,13 @@ export default function TourDetails() {
           {/* Hero Section */}
           <div className="tour-hero">
             <div className="hero-image-wrapper">
-              <img src="/assets/img/travel/showcase-9.webp" alt="Mediterranean Adventure Tour" className="img-fluid w-100" />
+              <img src="/assets/nepal/everest-base-camp.jpg" alt="Kathmandu, Pokhara & Chitwan Explorer Tour" className="img-fluid w-100" />
               <div className="hero-overlay">
                 <div className="hero-content">
-                  <h1>Mediterranean Adventure</h1>
+                  <h1>Kathmandu, Pokhara & Chitwan Explorer</h1>
                   <div className="hero-meta">
                     <span className="duration"><i className="bi bi-calendar"></i> 12 Days</span>
-                    <span className="destination"><i className="bi bi-geo-alt"></i> Italy, Greece &amp; Turkey</span>
+                    <span className="destination"><i className="bi bi-geo-alt"></i> Kathmandu, Pokhara &amp; Chitwan</span>
                     <span className="rating"><i className="bi bi-star-fill"></i> 4.8 (124 reviews)</span>
                   </div>
                   <p className="hero-tagline">Experience ancient wonders, pristine beaches, and vibrant cultures across three magnificent countries</p>
@@ -93,7 +93,7 @@ export default function TourDetails() {
             <div className="row">
               <div className="col-lg-8">
                 <h2>Tour Overview</h2>
-                <p>Embark on an unforgettable journey through the heart of the Mediterranean, where ancient civilizations left their mark on stunning landscapes. This comprehensive tour takes you from the romantic canals of Venice to the sun-soaked islands of Santorini, culminating in the magical city of Istanbul where East meets West.</p>
+                <p>Embark on an unforgettable journey through the heart of Nepal, where ancient civilizations left their mark on stunning landscapes. This comprehensive tour takes you from the medieval squares of Kathmandu to the lakeside calm of Pokhara, finishing among the jungles of Chitwan in the Terai.</p>
                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
               </div>
               <div className="col-lg-4">
@@ -120,7 +120,7 @@ export default function TourDetails() {
               <div className="itinerary-item">
                 <div className="day-number">Day 1</div>
                 <div className="day-content">
-                  <h4>Arrival in Venice</h4>
+                  <h4>Arrival in Kathmandu</h4>
                   <p>Welcome to the enchanting city of canals. Upon arrival, check into your waterfront hotel and enjoy a welcome dinner featuring fresh seafood and local Venetian specialties.</p>
                   <div className="day-details">
                     <span className="accommodation"><i className="bi bi-building"></i> Hotel Palazzo Vitturi</span>
@@ -132,7 +132,7 @@ export default function TourDetails() {
               <div className="itinerary-item">
                 <div className="day-number">Day 2</div>
                 <div className="day-content">
-                  <h4>Venice City Tour</h4>
+                  <h4>Kathmandu City Tour</h4>
                   <p>Explore St. Mark's Square, visit the magnificent Basilica, and take a gondola ride through the romantic canals. Afternoon visit to Murano Island to see traditional glassblowing demonstrations.</p>
                   <div className="day-details">
                     <span className="accommodation"><i className="bi bi-building"></i> Hotel Palazzo Vitturi</span>
@@ -168,8 +168,8 @@ export default function TourDetails() {
               <div className="itinerary-item">
                 <div className="day-number">Days 6-8</div>
                 <div className="day-content">
-                  <h4>Santorini Paradise</h4>
-                  <p>Flight to Greece and arrival in Santorini. Three days to explore the iconic blue-domed churches, stunning sunsets in Oia, wine tasting, and relaxation on unique volcanic beaches.</p>
+                  <h4>Pokhara Paradise</h4>
+                  <p>Drive to Pokhara and arrival in Pokhara. Three days to explore the iconic blue-domed churches, stunning sunsets in Oia, wine tasting, and relaxation on unique volcanic beaches.</p>
                   <div className="day-details">
                     <span className="accommodation"><i className="bi bi-building"></i> Canaves Oia Hotel</span>
                     <span className="meals"><i className="bi bi-cup-hot"></i> Breakfast Daily</span>
@@ -180,8 +180,8 @@ export default function TourDetails() {
               <div className="itinerary-item">
                 <div className="day-number">Days 9-11</div>
                 <div className="day-content">
-                  <h4>Istanbul Adventure</h4>
-                  <p>Fly to Istanbul for three incredible days exploring where Europe meets Asia. Visit Hagia Sophia, Blue Mosque, Grand Bazaar, and enjoy a Bosphorus cruise at sunset.</p>
+                  <h4>Chitwan Adventure</h4>
+                  <p>Drive to Chitwan for three incredible days in the Terai. Spot rhinos on the riverbank, visit a Tharu village, and enjoy a canoe trip at sunset.</p>
                   <div className="day-details">
                     <span className="accommodation"><i className="bi bi-building"></i> Four Seasons Sultanahmet</span>
                     <span className="meals"><i className="bi bi-cup-hot"></i> Breakfast, Farewell Dinner</span>
@@ -193,7 +193,7 @@ export default function TourDetails() {
                 <div className="day-number">Day 12</div>
                 <div className="day-content">
                   <h4>Departure</h4>
-                  <p>Transfer to Istanbul Airport for your departure flight. Take home memories of an incredible Mediterranean adventure that will last a lifetime.</p>
+                  <p>Transfer back to Kathmandu for your departure flight. Take home memories of an incredible Himalayan adventure that will last a lifetime.</p>
                   <div className="day-details">
                     <span className="meals"><i className="bi bi-cup-hot"></i> Breakfast</span>
                   </div>
@@ -216,9 +216,9 @@ export default function TourDetails() {
                     <li><i className="bi bi-check"></i> All entrance fees to attractions</li>
                     <li><i className="bi bi-check"></i> Private transportation</li>
                     <li><i className="bi bi-check"></i> Welcome and farewell dinners</li>
-                    <li><i className="bi bi-check"></i> Gondola ride in Venice</li>
-                    <li><i className="bi bi-check"></i> Wine tasting in Santorini</li>
-                    <li><i className="bi bi-check"></i> Bosphorus cruise in Istanbul</li>
+                    <li><i className="bi bi-check"></i> Boat ride on Phewa Lake</li>
+                    <li><i className="bi bi-check"></i> Coffee tasting in Pokhara</li>
+                    <li><i className="bi bi-check"></i> Canoe trip in Chitwan</li>
                   </ul>
                 </div>
               </div>
@@ -248,7 +248,7 @@ export default function TourDetails() {
               <div className="pricing-header">
                 <div className="price-item">
                   <h3>Starting from</h3>
-                  <div className="price-amount">$3,299</div>
+                  <div className="price-amount">Rs 3,299</div>
                   <p>per person (double occupancy)</p>
                 </div>
               </div>
@@ -257,21 +257,21 @@ export default function TourDetails() {
                   <div className="col-lg-4">
                     <div className="price-type">
                       <h4>Double Occupancy</h4>
-                      <div className="price">$3,299</div>
+                      <div className="price">Rs 3,299</div>
                       <p>per person</p>
                     </div>
                   </div>
                   <div className="col-lg-4">
                     <div className="price-type">
                       <h4>Single Supplement</h4>
-                      <div className="price">+$899</div>
+                      <div className="price">+Rs 899</div>
                       <p>additional</p>
                     </div>
                   </div>
                   <div className="col-lg-4">
                     <div className="price-type">
                       <h4>Group Discount</h4>
-                      <div className="price">-$200</div>
+                      <div className="price">-Rs 200</div>
                       <p>for 6+ people</p>
                     </div>
                   </div>
@@ -381,33 +381,33 @@ export default function TourDetails() {
             <h2>Photo Gallery</h2>
             <div className="gallery-grid">
               <div className="gallery-item">
-                <a href="/assets/img/travel/destination-1.webp" className="glightbox">
-                  <img src="/assets/img/travel/destination-1.webp" alt="Venice Canals" className="img-fluid" loading="lazy" />
+                <a href="/assets/nepal/bhaktapur.jpg" className="glightbox">
+                  <img src="/assets/nepal/bhaktapur.jpg" alt="Kathmandu Canals" className="img-fluid" loading="lazy" />
                 </a>
               </div>
               <div className="gallery-item">
-                <a href="/assets/img/travel/destination-2.webp" className="glightbox">
-                  <img src="/assets/img/travel/destination-2.webp" alt="Florence Cathedral" className="img-fluid" loading="lazy" />
+                <a href="/assets/nepal/pokhara.jpg" className="glightbox">
+                  <img src="/assets/nepal/pokhara.jpg" alt="Florence Cathedral" className="img-fluid" loading="lazy" />
                 </a>
               </div>
               <div className="gallery-item">
-                <a href="/assets/img/travel/destination-3.webp" className="glightbox">
-                  <img src="/assets/img/travel/destination-3.webp" alt="Roman Colosseum" className="img-fluid" loading="lazy" />
+                <a href="/assets/nepal/kathmandu.jpg" className="glightbox">
+                  <img src="/assets/nepal/kathmandu.jpg" alt="Roman Colosseum" className="img-fluid" loading="lazy" />
                 </a>
               </div>
               <div className="gallery-item">
-                <a href="/assets/img/travel/destination-4.webp" className="glightbox">
-                  <img src="/assets/img/travel/destination-4.webp" alt="Santorini Sunset" className="img-fluid" loading="lazy" />
+                <a href="/assets/nepal/patan.jpg" className="glightbox">
+                  <img src="/assets/nepal/patan.jpg" alt="Pokhara Sunset" className="img-fluid" loading="lazy" />
                 </a>
               </div>
               <div className="gallery-item">
-                <a href="/assets/img/travel/destination-5.webp" className="glightbox">
-                  <img src="/assets/img/travel/destination-5.webp" alt="Hagia Sophia" className="img-fluid" loading="lazy" />
+                <a href="/assets/nepal/manaslu.jpg" className="glightbox">
+                  <img src="/assets/nepal/manaslu.jpg" alt="Hagia Sophia" className="img-fluid" loading="lazy" />
                 </a>
               </div>
               <div className="gallery-item">
-                <a href="/assets/img/travel/destination-6.webp" className="glightbox">
-                  <img src="/assets/img/travel/destination-6.webp" alt="Mediterranean Cuisine" className="img-fluid" loading="lazy" />
+                <a href="/assets/nepal/annapurna.jpg" className="glightbox">
+                  <img src="/assets/nepal/annapurna.jpg" alt="Mediterranean Cuisine" className="img-fluid" loading="lazy" />
                 </a>
               </div>
             </div>
@@ -416,11 +416,11 @@ export default function TourDetails() {
           {/* Final CTA */}
           <div className="final-cta" data-aos="fade-up" data-aos-delay="1000">
             <div className="cta-content">
-              <h2>Ready for Your Mediterranean Adventure?</h2>
+              <h2>Ready for Your Kathmandu, Pokhara & Chitwan Explorer?</h2>
               <p>Limited spots available for 2024 departures. Book now to secure your place on this incredible journey.</p>
               <div className="cta-actions">
                 <Link to="/booking" className="btn-primary">Book Now</Link>
-                <a href="tel:+1-555-123-4567" className="btn-secondary">Call Us: +1 (555) 123-4567</a>
+                <a href="tel:+97714412345" className="btn-secondary">Call Us: +977 1 441 2345</a>
               </div>
               <div className="urgency-banner">
                 <i className="bi bi-clock"></i>
