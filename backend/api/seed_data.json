@@ -1,0 +1,689 @@
+{
+  "stats": [
+    {
+      "value": 1200,
+      "label": "Happy Travelers"
+    },
+    {
+      "value": 85,
+      "label": "Countries Covered"
+    },
+    {
+      "value": 15,
+      "label": "Years Experience"
+    }
+  ],
+  "features": [
+    {
+      "title": "Local Experts",
+      "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam.",
+      "icon": "bi bi-people-fill"
+    },
+    {
+      "title": "Safe & Secure",
+      "description": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum.",
+      "icon": "bi bi-shield-check"
+    },
+    {
+      "title": "Best Prices",
+      "description": "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet consectetur adipisci velit.",
+      "icon": "bi bi-cash"
+    },
+    {
+      "title": "24/7 Support",
+      "description": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam nisi.",
+      "icon": "bi bi-headset"
+    },
+    {
+      "title": "Global Destinations",
+      "description": "Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae.",
+      "icon": "bi bi-geo-alt-fill"
+    },
+    {
+      "title": "Premium Experience",
+      "description": "Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim.",
+      "icon": "bi bi-star-fill"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Saul Goodman",
+      "role": "Ceo & Founder",
+      "message": "Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.",
+      "image": "/assets/img/person/person-m-9.webp"
+    },
+    {
+      "name": "Sara Wilsson",
+      "role": "Designer",
+      "message": "Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.",
+      "image": "/assets/img/person/person-f-5.webp"
+    },
+    {
+      "name": "Jena Karlis",
+      "role": "Store Owner",
+      "message": "Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.",
+      "image": "/assets/img/person/person-f-12.webp"
+    },
+    {
+      "name": "Matt Brandon",
+      "role": "Freelancer",
+      "message": "Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.",
+      "image": "/assets/img/person/person-m-12.webp"
+    },
+    {
+      "name": "John Larson",
+      "role": "Entrepreneur",
+      "message": "Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.",
+      "image": "/assets/img/person/person-m-13.webp"
+    }
+  ],
+  "home_tours": [
+    {
+      "title": "Serene Beach Retreat",
+      "summary": "Mauris ipsum neque, cursus ac ipsum at, iaculis facilisis ligula. Suspendisse non sapien vel enim cursus semper.",
+      "image": "/assets/img/travel/tour-1.webp",
+      "badge": "Top Rated",
+      "badge_type": "accent",
+      "price": 2150.0,
+      "duration_days": 8,
+      "group_size": 6,
+      "highlights": [
+        "Maldives",
+        "Seychelles",
+        "Bora Bora"
+      ],
+      "rating": 4.8,
+      "reviews_count": 95
+    },
+    {
+      "title": "Arctic Wilderness Expedition",
+      "summary": "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec dictum non massa nec fermentum.",
+      "image": "/assets/img/travel/tour-2.webp",
+      "badge": "Only 3 Spots!",
+      "badge_type": "limited",
+      "price": 5700.0,
+      "duration_days": 10,
+      "group_size": 8,
+      "highlights": [
+        "Greenland",
+        "Iceland",
+        "Norway"
+      ],
+      "rating": 4.6,
+      "reviews_count": 55
+    },
+    {
+      "title": "Sahara Desert Discovery",
+      "summary": "Pellentesque euismod tincidunt turpis ac tristique. Phasellus vitae lacus in enim mollis facilisis vel quis ex. In hac habitasse platea dictumst.",
+      "image": "/assets/img/travel/tour-4.webp",
+      "badge": "Newly Added",
+      "badge_type": "new",
+      "price": 1400.0,
+      "duration_days": 5,
+      "group_size": 10,
+      "highlights": [
+        "Morocco",
+        "Egypt",
+        "Dubai"
+      ],
+      "rating": 4.9,
+      "reviews_count": 72
+    },
+    {
+      "title": "Mediterranean Coastal Cruise",
+      "summary": "Nullam lacinia justo eget ex sodales, vel finibus orci aliquet. Donec auctor, elit ut molestie gravida, magna mi molestie nisi.",
+      "image": "/assets/img/travel/tour-5.webp",
+      "badge": "Popular Choice",
+      "badge_type": "accent",
+      "price": 1980.0,
+      "duration_days": 9,
+      "group_size": 15,
+      "highlights": [
+        "Greece",
+        "Croatia",
+        "Italy"
+      ],
+      "rating": 4.7,
+      "reviews_count": 110
+    },
+    {
+      "title": "Amazon Rainforest Trek",
+      "summary": "Quisque dictum felis eu tortor mollis, quis tincidunt arcu pharetra. A pellentesque sit amet, consectetur adipiscing elit.",
+      "image": "/assets/img/travel/tour-6.webp",
+      "badge": "Eco-Friendly",
+      "badge_type": "cultural",
+      "price": 2650.0,
+      "duration_days": 12,
+      "group_size": 10,
+      "highlights": [
+        "Brazil",
+        "Ecuador",
+        "Peru"
+      ],
+      "rating": 4.5,
+      "reviews_count": 88
+    },
+    {
+      "title": "Patagonian Peaks & Glaciers",
+      "summary": "Vivamus eget semper neque. Ut porttitor mi at odio egestas, non vestibulum est malesuada. Nunc facilisis in felis eget efficitur.",
+      "image": "/assets/img/travel/tour-8.webp",
+      "badge": "Adventure Seekers",
+      "badge_type": "adventure",
+      "price": 3950.0,
+      "duration_days": 14,
+      "group_size": 10,
+      "highlights": [
+        "Argentina",
+        "Chile",
+        "Ushuaia"
+      ],
+      "rating": 4.9,
+      "reviews_count": 60
+    }
+  ],
+  "home_destinations": [
+    {
+      "name": "Tropical Paradise",
+      "country": "Maldives",
+      "tagline": "Pristine beaches, crystal-clear waters, and luxury overwater villas await in this tropical paradise destination.",
+      "description": "Pristine beaches, crystal-clear waters, and luxury overwater villas await in this tropical paradise destination.",
+      "image": "/assets/img/travel/destination-3.webp",
+      "tag": "Popular Choice",
+      "tours_count": 22,
+      "rating": 4.9,
+      "reviews_count": 412,
+      "starting_price": 2150.0,
+      "featured": true
+    },
+    {
+      "name": "Mountain Adventure",
+      "country": "Nepal",
+      "tagline": "Breathtaking Himalayan peaks and ancient Buddhist temples create an unforgettable spiritual journey.",
+      "description": "Breathtaking Himalayan peaks and ancient Buddhist temples create an unforgettable spiritual journey.",
+      "image": "/assets/img/travel/destination-7.webp",
+      "tag": "",
+      "badge": "Best Value",
+      "badge_style": "",
+      "tours_count": 16,
+      "rating": 4.8,
+      "starting_price": 1420.0,
+      "featured": true
+    },
+    {
+      "name": "Cultural Heritage",
+      "country": "Peru",
+      "tagline": "Discover ancient civilizations, colorful markets, and archaeological wonders in the heart of South America.",
+      "description": "Discover ancient civilizations, colorful markets, and archaeological wonders in the heart of South America.",
+      "image": "/assets/img/travel/destination-11.webp",
+      "tag": "",
+      "badge": "",
+      "badge_style": "",
+      "tours_count": 9,
+      "rating": 4.7,
+      "starting_price": 980.0,
+      "featured": true
+    },
+    {
+      "name": "Safari Experience",
+      "country": "Kenya",
+      "tagline": "Witness the Big Five and experience the great migration in Africa's most spectacular wildlife reserves.",
+      "description": "Witness the Big Five and experience the great migration in Africa's most spectacular wildlife reserves.",
+      "image": "/assets/img/travel/destination-16.webp",
+      "tag": "",
+      "badge": "Limited Spots",
+      "badge_style": "limited",
+      "tours_count": 11,
+      "rating": 4.9,
+      "starting_price": 2750.0,
+      "featured": true
+    }
+  ],
+  "blog_article": {
+    "title": "The Evolution of User Interface Design: From Skeuomorphism to Neumorphism",
+    "image": "/assets/img/blog/blog-hero-1.webp",
+    "paragraphs": [
+      "The journey of user interface design has been marked by significant shifts in aesthetic approaches, each era bringing its own unique perspective on how digital interfaces should look and feel.",
+      "From the early days of graphical user interfaces to today's sophisticated design systems, the evolution of UI design reflects not just technological advancement, but also changing user expectations and cultural shifts in how we interact with digital products.",
+      "Design is not just what it looks like and feels like. Design is how it works.",
+      "Skeuomorphic design dominated the early years of digital interfaces, attempting to mirror real-world objects in digital form. This approach helped users transition from physical to digital interactions through familiar visual metaphors.",
+      "Detailed representations of materials like leather, metal, and paper",
+      "Digital elements mimicking their physical counterparts",
+      "As users became more comfortable with digital interfaces, design began moving towards simplification. Flat design emerged as a reaction to the ornate details of skeuomorphism, emphasizing clarity and efficiency.",
+      "Google's Material Design emerged as a comprehensive design system that combined the simplicity of flat design with subtle depth cues, creating a more intuitive user experience while maintaining modern aesthetics.",
+      "Surfaces and edges provide meaningful interaction cues",
+      "Deliberate color choices and intentional white space",
+      "Animation informs and reinforces user actions",
+      "Neumorphism represents the latest evolution in UI design, combining aspects of skeuomorphism with modern minimal aesthetics. This style creates soft, extruded surfaces that appear to emerge from the background."
+    ]
+  },
+  "destinations": [
+    {
+      "name": "Maldives",
+      "slug": "maldives",
+      "country": "Maldives",
+      "description": "A cluster of idyllic islands, boasting sapphire waters and charming overwater retreats.",
+      "image": "/assets/img/travel/destination-2.webp",
+      "tag": "Elysian",
+      "tag_style": "destination-tag luxury",
+      "tours_count": 15,
+      "starting_price": 2450.0,
+      "category": "coastal"
+    },
+    {
+      "name": "Rome, Italy",
+      "slug": "rome-italy",
+      "country": "Rome, Italy",
+      "description": "The timeless city, where ancient ruins meet breathtaking Renaissance artistry.",
+      "image": "/assets/img/travel/destination-4.webp",
+      "tag": "Historic",
+      "tag_style": "destination-tag cultural",
+      "tours_count": 18,
+      "starting_price": 1320.0,
+      "category": "historical"
+    },
+    {
+      "name": "Swiss Alps",
+      "slug": "swiss-alps",
+      "country": "Swiss Alps",
+      "description": "Grandiose peaks and unspoiled mountain hamlets await your discovery.",
+      "image": "/assets/img/travel/destination-6.webp",
+      "tag": "Alpine",
+      "tag_style": "destination-tag adventure",
+      "tours_count": 10,
+      "starting_price": 1980.0,
+      "category": "mountain"
+    },
+    {
+      "name": "Costa Rica",
+      "slug": "costa-rica",
+      "country": "Costa Rica",
+      "description": "Lush rainforests, abundant wildlife, and responsible eco-tourism experiences.",
+      "image": "/assets/img/travel/destination-8.webp",
+      "tag": "Eco-Venture",
+      "tag_style": "destination-tag nature",
+      "tours_count": 14,
+      "starting_price": 1650.0,
+      "category": "tropical"
+    },
+    {
+      "name": "Dubai, UAE",
+      "slug": "dubai-uae",
+      "country": "Dubai, UAE",
+      "description": "A dazzling skyline where futuristic visions meet authentic Arabian warmth.",
+      "image": "/assets/img/travel/destination-10.webp",
+      "tag": "Cosmopolitan",
+      "tag_style": "destination-tag modern",
+      "tours_count": 20,
+      "starting_price": 1470.0,
+      "category": "urban"
+    },
+    {
+      "name": "Amalfi Coast",
+      "slug": "amalfi-coast",
+      "country": "Amalfi Coast",
+      "description": "Striking cliffs and picturesque villages perched above the cerulean Mediterranean.",
+      "image": "/assets/img/travel/destination-12.webp",
+      "tag": "Enchanting",
+      "tag_style": "destination-tag romantic",
+      "tours_count": 13,
+      "starting_price": 1850.0,
+      "category": "coastal"
+    },
+    {
+      "name": "Thailand",
+      "slug": "thailand",
+      "country": "Thailand",
+      "description": "Gilded temples, pristine beaches, and bustling street markets await.",
+      "image": "/assets/img/travel/destination-14.webp",
+      "tag": "Vibrant",
+      "tag_style": "destination-tag popular",
+      "tours_count": 22,
+      "starting_price": 1100.0,
+      "category": "tropical"
+    },
+    {
+      "name": "Nepal Himalayas",
+      "slug": "nepal-himalayas",
+      "country": "Nepal Himalayas",
+      "description": "Home to the world's highest peaks and ancient, serene Buddhist sanctuaries.",
+      "image": "/assets/img/travel/destination-16.webp",
+      "tag": "Ascent",
+      "tag_style": "destination-tag trekking",
+      "tours_count": 8,
+      "starting_price": 2300.0,
+      "category": "mountain"
+    },
+    {
+      "name": "Egypt",
+      "slug": "egypt",
+      "country": "Egypt",
+      "description": "The eternal wonders of pharaohs and the majestic flow of the River Nile.",
+      "image": "/assets/img/travel/destination-18.webp",
+      "tag": "Timeless",
+      "tag_style": "destination-tag ancient",
+      "tours_count": 16,
+      "starting_price": 1750.0,
+      "category": "historical"
+    },
+    {
+      "name": "Singapore",
+      "slug": "singapore",
+      "country": "Singapore",
+      "description": "A modern garden city, celebrated for its bold architecture and diverse culinary scene.",
+      "image": "/assets/img/travel/destination-20.webp",
+      "tag": "Family-Friendly",
+      "tag_style": "destination-tag family",
+      "tours_count": 17,
+      "starting_price": 1399.0,
+      "category": "urban"
+    }
+  ],
+  "tours_page": [
+    {
+      "title": "Swiss Alps Adventure",
+      "summary": "Experience breathtaking mountain views and charming alpine villages in the heart of Switzerland.",
+      "image": "/assets/img/travel/tour-3.webp",
+      "badge": "",
+      "badge_type": "accent",
+      "price": 749.0,
+      "duration_days": 6,
+      "group_size": 10,
+      "highlights": [],
+      "rating": 4.8,
+      "reviews_count": 124
+    },
+    {
+      "title": "Iceland Northern Lights",
+      "summary": "Chase the aurora borealis and explore ice caves, geysers, and dramatic waterfalls.",
+      "image": "/assets/img/travel/tour-11.webp",
+      "badge": "",
+      "badge_type": "accent",
+      "price": 1199.0,
+      "duration_days": 8,
+      "group_size": 10,
+      "highlights": [],
+      "rating": 4.9,
+      "reviews_count": 89
+    },
+    {
+      "title": "Magical Morocco Tour",
+      "summary": "Discover ancient medinas, sahara desert, and vibrant markets in this exotic destination.",
+      "image": "/assets/img/travel/tour-18.webp",
+      "badge": "",
+      "badge_type": "accent",
+      "price": 899.0,
+      "duration_days": 9,
+      "group_size": 10,
+      "highlights": [],
+      "rating": 4.7,
+      "reviews_count": 156
+    },
+    {
+      "title": "Peru Machu Picchu Trek",
+      "summary": "Hike the legendary Inca Trail and discover the lost city of Machu Picchu.",
+      "image": "/assets/img/travel/tour-5.webp",
+      "badge": "",
+      "badge_type": "accent",
+      "price": 1399.0,
+      "duration_days": 12,
+      "group_size": 10,
+      "highlights": [],
+      "rating": 4.9,
+      "reviews_count": 203
+    },
+    {
+      "title": "Vietnam Discovery",
+      "summary": "From bustling Hanoi to serene Ha Long Bay, explore Vietnam's diverse landscapes.",
+      "image": "/assets/img/travel/tour-26.webp",
+      "badge": "",
+      "badge_type": "accent",
+      "price": 679.0,
+      "duration_days": 10,
+      "group_size": 10,
+      "highlights": [],
+      "rating": 4.6,
+      "reviews_count": 178
+    },
+    {
+      "title": "Australia Highlights",
+      "summary": "Explore Sydney, Melbourne, and the Great Barrier Reef in this comprehensive tour.",
+      "image": "/assets/img/travel/tour-13.webp",
+      "badge": "",
+      "badge_type": "accent",
+      "price": 1799.0,
+      "duration_days": 14,
+      "group_size": 10,
+      "highlights": [],
+      "rating": 4.8,
+      "reviews_count": 95
+    }
+  ],
+  "gallery": [
+    {
+      "image": "/assets/img/gallery/gallery-1.webp",
+      "title": "Natural Beauty",
+      "category": "nature"
+    },
+    {
+      "image": "/assets/img/gallery/gallery-2.webp",
+      "title": "Urban Landscape",
+      "category": "architecture"
+    },
+    {
+      "image": "/assets/img/gallery/gallery-3.webp",
+      "title": "Candid Moments",
+      "category": "people"
+    },
+    {
+      "image": "/assets/img/gallery/gallery-4.webp",
+      "title": "Wilderness",
+      "category": "nature"
+    },
+    {
+      "image": "/assets/img/gallery/gallery-5.webp",
+      "title": "Modern Design",
+      "category": "architecture"
+    },
+    {
+      "image": "/assets/img/gallery/gallery-6.webp",
+      "title": "Portrait Studies",
+      "category": "people"
+    },
+    {
+      "image": "/assets/img/gallery/gallery-7.webp",
+      "title": "Serene Waters",
+      "category": "nature"
+    },
+    {
+      "image": "/assets/img/gallery/gallery-8.webp",
+      "title": "Historical Places",
+      "category": "architecture"
+    }
+  ],
+  "blog_posts": [
+    {
+      "title": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua",
+      "slug": "sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore-magna-a",
+      "excerpt": "Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "category": "Technology",
+      "date": "Apr. 14th, 2022",
+      "image": "/assets/img/blog/blog-post-9.webp"
+    },
+    {
+      "title": "Ut enim ad minim veniam quis nostrud exercitation",
+      "slug": "ut-enim-ad-minim-veniam-quis-nostrud-exercitation",
+      "excerpt": "",
+      "category": "Business",
+      "date": "Apr. 13th, 2022",
+      "image": "/assets/img/blog/blog-post-portrait-1.webp"
+    },
+    {
+      "title": "Duis aute irure dolor in reprehenderit in voluptate",
+      "slug": "duis-aute-irure-dolor-in-reprehenderit-in-voluptate",
+      "excerpt": "",
+      "category": "Lifestyle",
+      "date": "Apr. 12th, 2022",
+      "image": "/assets/img/blog/blog-post-portrait-2.webp"
+    },
+    {
+      "title": "Excepteur sint occaecat cupidatat non proident",
+      "slug": "excepteur-sint-occaecat-cupidatat-non-proident",
+      "excerpt": "",
+      "category": "Tech",
+      "date": "Apr. 11th, 2022",
+      "image": "/assets/img/blog/blog-post-9.webp"
+    },
+    {
+      "title": "Sunt in culpa qui officia deserunt mollit anim",
+      "slug": "sunt-in-culpa-qui-officia-deserunt-mollit-anim",
+      "excerpt": "",
+      "category": "Sports",
+      "date": "Apr. 10th, 2022",
+      "image": "/assets/img/blog/blog-post-3.webp"
+    },
+    {
+      "title": "Id est laborum et dolorum fuga et harum quidem",
+      "slug": "id-est-laborum-et-dolorum-fuga-et-harum-quidem",
+      "excerpt": "",
+      "category": "Culture",
+      "date": "Apr. 9th, 2022",
+      "image": "/assets/img/blog/blog-post-6.webp"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I create a new account?",
+      "answer": "Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Donec sollicitudin molestie malesuada. Vestibulum ac diam sit amet quam vehicula elementum. Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.",
+      "category": "General Inquiries"
+    },
+    {
+      "question": "What are the system requirements?",
+      "answer": "Vivamus suscipit tortor eget felis porttitor volutpat. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui.",
+      "category": "General Inquiries"
+    },
+    {
+      "question": "Can I access my data offline?",
+      "answer": "Nulla quis lorem ut libero malesuada feugiat. Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui. Nulla porttitor accumsan tincidunt. Quisque velit nisi, pretium ut lacinia in, elementum id enim.",
+      "category": "General Inquiries"
+    },
+    {
+      "question": "How do I report a bug or issue?",
+      "answer": "Pellentesque in ipsum id orci porta dapibus. Nulla quis lorem ut libero malesuada feugiat. Donec sollicitudin molestie malesuada. Sed porttitor lectus nibh.",
+      "category": "General Inquiries"
+    },
+    {
+      "question": "What is your data privacy policy?",
+      "answer": "Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Vestibulum ac diam sit amet quam vehicula elementum. Sed porttitor lectus nibh.",
+      "category": "General Inquiries"
+    },
+    {
+      "question": "How do I reset my password?",
+      "answer": "Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus. Nulla quis lorem ut libero malesuada feugiat.",
+      "category": "Account Services"
+    },
+    {
+      "question": "How to update account information?",
+      "answer": "Donec rutrum congue leo eget malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi.",
+      "category": "Account Services"
+    },
+    {
+      "question": "What payment methods are accepted?",
+      "answer": "Pellentesque in ipsum id orci porta dapibus. Sed porttitor lectus nibh. Cras ultricies ligula sed magna dictum porta. Curabitur aliquet quam id dui posuere blandit. Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus.",
+      "category": "Billing & Payments"
+    },
+    {
+      "question": "When will my payment be processed?",
+      "answer": "Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. Nulla porttitor accumsan tincidunt. Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Quisque velit nisi, pretium ut lacinia in.",
+      "category": "Billing & Payments"
+    },
+    {
+      "question": "Can I get a refund for my purchase?",
+      "answer": "Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Donec sollicitudin molestie malesuada.",
+      "category": "Billing & Payments"
+    }
+  ],
+  "slider_testimonials": [
+    {
+      "name": "Saul Goodman",
+      "role": "Client",
+      "heading": "Sed ut perspiciatis unde omnis",
+      "message": "Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.",
+      "message_second": "Beatae magnam dolore quia ipsum. Voluptatem totam et qui dolore dignissimos. Amet quia sapiente laudantium nihil illo et assumenda sit cupiditate. Nam perspiciatis perferendis minus consequatur. Enim ut eos quo.",
+      "image": "/assets/img/person/person-m-7.webp"
+    },
+    {
+      "name": "Sara Wilsson",
+      "role": "Designer",
+      "heading": "Nemo enim ipsam voluptatem",
+      "message": "Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.",
+      "message_second": "Dolorem excepturi esse qui amet maxime quibusdam aut repellendus voluptatum. Corrupti enim a repellat cumque est laborum fuga consequuntur. Dolorem nostrum deleniti quas voluptatem iure dolorum rerum. Repudiandae doloribus ut repellat harum vero aut. Modi aut velit aperiam aspernatur odit ut vitae.",
+      "image": "/assets/img/person/person-f-8.webp"
+    },
+    {
+      "name": "Matt Brandon",
+      "role": "Freelancer",
+      "heading": "Labore nostrum eos impedit",
+      "message": "Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.",
+      "message_second": "Itaque ut explicabo vero occaecati est quam rerum sed. Numquam tempora aut aut quaerat quia illum. Nobis quia autem odit ipsam numquam. Doloribus sit sint corporis eius totam fuga. Hic nostrum suscipit corrupti nam expedita adipisci aut optio.",
+      "image": "/assets/img/person/person-m-9.webp"
+    },
+    {
+      "name": "Jena Karlis",
+      "role": "Store Owner",
+      "heading": "Impedit dolor facilis nulla",
+      "message": "Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.",
+      "message_second": "Omnis aspernatur accusantium qui delectus praesentium repellendus. Facilis sint odio aspernatur voluptas commodi qui qui qui pariatur. Corrupti deleniti itaque quaerat ipsum deleniti culpa tempora tempore. Et consequatur exercitationem hic aspernatur nobis est voluptatibus architecto laborum.",
+      "image": "/assets/img/person/person-f-10.webp"
+    }
+  ],
+  "masonry_testimonials": [
+    {
+      "name": "Rachel Bennett",
+      "role": "Strategy Director",
+      "heading": "",
+      "message": "Implementing innovative strategies has revolutionized our approach to market challenges and competitive positioning.",
+      "message_second": "",
+      "image": "/assets/img/person/person-f-7.webp"
+    },
+    {
+      "name": "Daniel Morgan",
+      "role": "Chief Innovation Officer",
+      "heading": "",
+      "message": "Exceptional service delivery and innovative solutions have transformed our business operations, leading to remarkable growth and enhanced customer satisfaction across all touchpoints.",
+      "message_second": "",
+      "image": "/assets/img/person/person-m-7.webp"
+    },
+    {
+      "name": "Emma Thompson",
+      "role": "Digital Lead",
+      "heading": "",
+      "message": "Strategic partnership has enabled seamless digital transformation and operational excellence.",
+      "message_second": "",
+      "image": "/assets/img/person/person-f-8.webp"
+    },
+    {
+      "name": "Christopher Lee",
+      "role": "Technical Director",
+      "heading": "",
+      "message": "Professional expertise and dedication have significantly improved our project delivery timelines and quality metrics.",
+      "message_second": "",
+      "image": "/assets/img/person/person-m-8.webp"
+    },
+    {
+      "name": "Olivia Carter",
+      "role": "Product Manager",
+      "heading": "",
+      "message": "Collaborative approach and industry expertise have revolutionized our product development cycle, resulting in faster time-to-market and increased customer engagement levels.",
+      "message_second": "",
+      "image": "/assets/img/person/person-f-9.webp"
+    },
+    {
+      "name": "Nathan Brooks",
+      "role": "UX Director",
+      "heading": "",
+      "message": "Innovative approach to user experience design has significantly enhanced our platform's engagement metrics and customer retention rates.",
+      "message_second": "",
+      "image": "/assets/img/person/person-m-13.webp"
+    }
+  ]
+}

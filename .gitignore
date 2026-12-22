@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+venv/
+.venv/
+
+# builds
+dist/
+build/
+staticfiles/
+
+# local database & env
+db.sqlite3
+*.sqlite3
+.env
+.env.local
+
+# local reference material / dev helpers (not part of the app)
+mirror/
+.mirror_site.py
+.extract_seed.py
+/seed_data.json
+
+# python
+__pycache__/
+*.pyc
+
+# logs
+
+# editor / os
+.DS_Store
+*.log
