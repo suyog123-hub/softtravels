@@ -111,6 +111,7 @@ export default function Header() {
     <header id="header" className="header d-flex align-items-center fixed-top">
       <div className="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
         <Link to="/" className="logo d-flex align-items-center me-auto me-xl-0" onClick={closeMobile}>
+          <img src="/assets/logo.svg" alt="" />
           <h1 className="sitename">{BRAND}</h1>
         </Link>
 

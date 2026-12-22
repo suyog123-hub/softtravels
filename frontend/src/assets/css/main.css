@@ -2736,7 +2736,7 @@ section,
 }
 
 .travel-about .cta-banner {
-  background: linear-gradient(135deg, color-mix(in srgb, var(--accent-color), transparent 10%), color-mix(in srgb, var(--heading-color), transparent 10%)), url("/assets/img/travel/showcase-12.webp") center/cover;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent-color), transparent 10%), color-mix(in srgb, var(--heading-color), transparent 10%)), url("/assets/nepal/manaslu.jpg") center/cover;
   border-radius: 25px;
   min-height: 400px;
   position: relative;

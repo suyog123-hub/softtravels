@@ -22,6 +22,7 @@ export default function Footer() {
         <div className="row gy-4">
           <div className="col-lg-4 col-md-6 footer-about">
             <Link to="/" className="d-flex align-items-center">
+              <img src="/assets/logo.svg" alt="" />
               <span className="sitename">{BRAND}</span>
             </Link>
             <div className="footer-contact pt-3">
