@@ -145,3 +145,4 @@ Or with the GitHub CLI: `gh repo create <repo-name> --public --source=. --push`.
   (licensed for reuse with attribution, which is kept in the footer).
 - Nepal photography from Wikimedia Commons, stored locally in
   `frontend/public/assets/nepal/` with per-file credits in `frontend/public/assets/nepal/credits.json`.
+# ToursandTravel
