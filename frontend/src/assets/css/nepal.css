@@ -32,3 +32,22 @@
     padding: 6px 12px;
   }
 }
+
+/* Between 1200 and 1400px the full desktop nav plus the long brand do not fit */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .header .logo h1 {
+    font-size: 18px;
+  }
+
+  .header .btn-getstarted {
+    margin-left: 12px;
+    padding: 7px 14px;
+    font-size: 13px;
+  }
+
+  .navmenu a,
+  .navmenu a:focus {
+    padding: 18px 8px;
+    font-size: 14px;
+  }
+}
