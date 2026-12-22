@@ -51,3 +51,27 @@
     font-size: 14px;
   }
 }
+
+/* Light theme for the hero booking form (it inherits the hero's dark-section colors by default) */
+.travel-hero .booking-form-wrapper .booking-form {
+  background-color: #ffffff;
+  color-scheme: light;
+  box-shadow: 0 10px 40px rgba(3, 16, 19, 0.35);
+}
+
+.travel-hero .booking-form-wrapper .booking-form .form-title,
+.travel-hero .booking-form-wrapper .booking-form label {
+  color: #1c4b56;
+}
+
+.travel-hero .booking-form-wrapper .booking-form .form-control,
+.travel-hero .booking-form-wrapper .booking-form .form-select {
+  background-color: #ffffff;
+  color: #051e23;
+  border-color: #cfdde0;
+}
+
+.travel-hero .booking-form-wrapper .booking-form .form-control::placeholder,
+.travel-hero .booking-form-wrapper .booking-form .form-select::placeholder {
+  color: #7a8a8e;
+}
